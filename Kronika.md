@@ -214,7 +214,7 @@ Kiedy pod wsią zapalił się las, mężczyzn akurat nie było. Strażaczki rusz
 
 ### Dokąd nie poszły prosięta
 
-Pod koniec 2000 roku spółka Poldanor chciała zbudować koło wsi fermę na piętnaście tysięcy prosiąt. Protestowali sąsiedzi z gminy Miastko i część mieszkańców okolicy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59941) Firma zrezygnowała. „Nie chcieliśmy się kłócić z samorządem miasteckim”, tłumaczył jej przedstawiciel w marcu 2001 roku. Wtedy chciała już budować koło Łękini. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
+Pod koniec 2000 roku spółka Poldanor chciała zbudować koło wsi fermę na piętnaście tysięcy prosiąt. Protestowali sąsiedzi z gminy Miastko i część mieszkańców okolicy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59941) Firma zrezygnowała. „Nie chcieliśmy się kłócić z samorządem miasteckim”, tłumaczył jej przedstawiciel w marcu 2001 roku. Wtedy chciała już budować koło [Łękini](https://adamzorib.github.io/lekinia/). [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
 
 ### Hostia w wozie strażackim
 
@@ -441,7 +441,7 @@ Tu była parafia. Ksiądz przyjeżdżał do Starzna co trzecią niedzielę. [3](
 
 Sąsiednia wieś w tej samej parafii. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-**Kroniki okolicy** [Koczała](https://adamzorib.github.io/koczala/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Breńsk](https://adamzorib.github.io/brensk/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer wzdłuż jeziora
 
