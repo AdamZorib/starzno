@@ -16,7 +16,7 @@ Opis granicy ziemi człuchowskiej w książce z 1858 roku. Jest jezioro, wsi 
 
 ### Gród na wyspie
 
-Na mapie z 1935 roku na wyspie w Jeziorze Głębokim stoi podpis „Burgwall”, czyli grodzisko. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) To zapewne ten sam punkt graniczny, co pięćset lat wcześniej. Kto i kiedy mieszkał na wyspie, nie wiemy.
+Na mapie z 1935 roku na wyspie w Jeziorze Głębokim stoi podpis „Burgwall”, czyli grodzisko. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) To zapewne ten sam punkt graniczny, co pięćset lat wcześniej. W 1896 roku zbadało ją muzeum z Gdańska. Znalazło dużo węgla dębowego, kilka zdobionych skorup, kawałek żelaza i resztki dębowych pali, które biegły do brzegu. [62](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) Kto mieszkał na wyspie, nie wiemy.
 
 Badacz dziejów wsi Jacek Bublewicz przypuszczał, że Starzno istniało już przed 1310 rokiem i zniszczyły je wojny XV wieku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Dokumentu nie znaleźliśmy. Pewne jest, że w 1564 roku miejsce miało już nazwę, ale stało puste. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -198,7 +198,7 @@ W 1937 roku geograf podał Starzno jako przykład wsi, której wyrosła tylko 
 
 ### Rok 1945
 
-O walkach wiemy mało. Według książki o wojnie na Pomorzu pod koniec lutego 1945 roku walczono tu ciężko o każdy dom. Czytaliśmy tylko jej krótki fragment. [49](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk wydrukowany w 1970 roku podaje, że Starzno zajęła 19. armia dopiero na początku marca. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Co stało się z mieszkańcami, nie wiemy. Jeśli ktoś ma relację z tych dni, prosimy o wiadomość.
+O walkach wiemy mało. Według książki o wojnie na Pomorzu pod koniec lutego 1945 roku walczono tu ciężko o każdy dom. Czytaliśmy tylko jej krótki fragment. [49](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk wydrukowany w 1970 roku podaje, że Starzno zajęła 19. armia dopiero na początku marca. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) 4 marca depesza z Londynu wymieniła „Starsen” i „Gross Peterkau”, czyli [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/), wśród zajętych miejscowości. [63](https://archive.org/details/BNA_S001181802_19450304N11129) Co stało się z mieszkańcami, nie wiemy. Jeśli ktoś ma relację z tych dni, prosimy o wiadomość.
 
 ## Od 1945 · Strażaczki, bigos i byk Reks
 
@@ -208,7 +208,7 @@ We wrześniu 1947 roku mieszkało tu 35 rodzin polskich i 13 ukraińskich, prz
 
 ### Kawa w remizie
 
-8 marca 1994 roku, w Dniu Kobiet, strażacy zaprosili panie na kawę do remizy. „Żony nie chciały nas puszczać do straży, dopóki same się nie zapiszą”, wspominał prezes Stanisław Jarocki. No i się zapisały. W 2000 roku była to jedyna kobieca drużyna w powiecie. Dowodziła Ewa Dunda z Ostrówka. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
+8 marca 1994 roku, w Dniu Kobiet, strażacy zaprosili panie na kawę do remizy. „Żony nie chciały nas puszczać do straży, dopóki same się nie zapiszą”, wspominał prezes Stanisław Jarocki. No i się zapisały. W 2000 roku była to jedyna kobieca drużyna w powiecie. Dowodziła Ewa Dunda z Ostrówka. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) Dwa miesiące później ta sama gazeta znalazła dziewczęcą drużynę w Pietrzykowie i napisała, że to ona jest „prawdopodobnie jedyna”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
 
 Kiedy pod wsią zapalił się las, mężczyzn akurat nie było. Strażaczki ruszyły same. „Zanim przyjechaliśmy, pożar był już ugaszony”, przyznał prezes. Najmłodsza miała szesnaście lat, najstarsza czterdzieści pięć. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
 
@@ -308,7 +308,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1945** — Walki o wieś. [49](https://archive.org/details/pommern1945eines0000lind)
 
-**III 1945** — Wieś zajmuje 19. armia. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**III 1945** — Wieś zajmuje 19. armia. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **14 IX 1947** — 35 rodzin polskich i 13 ukraińskich. [50](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -401,7 +401,7 @@ Szukaj zestawu *Starsen, Kreis Schlochau*. W starszych papierach są *Königlic
 
 W 1910 roku urząd stanu cywilnego był na miejscu (*Standesamt Starsen*). Katolicy należeli do parafii w Koczale (*Flötenstein*), ewangelicy do Pietrzykowa (*Groß Peterkau*). [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Pocztę wożono z Miastka (*Rummelsburg*), a od 1889 roku ze Świeszyna (*Schwessin*). [34](https://www.digitale-sammlungen.de/de/view/bsb11481055?page=172)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [62](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -443,7 +443,7 @@ Tu była parafia. Ksiądz przyjeżdżał do Starzna co trzecią niedzielę. [3](
 
 Sąsiednia wieś w tej samej parafii. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-**Kroniki okolicy** [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer wzdłuż jeziora
 
@@ -670,10 +670,19 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 61. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) · PL  
    Biskup Edward Dajczak święci odnowioną ambonę i chrzcielnicę; dwujęzyczna tablica dla darczyńców. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+62. [Verhandlungen des Westpreußischen Provinzial-Landtages 20, 1897, sprawozdanie muzeum prowincjonalnego](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) · DE  
+   S. 199: grodzisko na wyspie w jeziorze Deeper koło Klein Peterkau, resztki mostu palowego; pomógł pastor Gerner. — Odczyt ze skanu · XII 2026
+
+63. [Crítica (Buenos Aires), 4 III 1945](https://archive.org/details/BNA_S001181802_19450304N11129) · DE  
+   Depesza Reutera: wojska Rokossowskiego zajęły Miastko, Starsen i Gross Peterkau. — Odczyt ze skanu · XII 2026
+
+64. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 XII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) · PL  
+   „Nasze sołectwo”: Pietrzykowo u progu XXI wieku, cztery drużyny strażackie. — Tekst rozpoznany maszynowo · XII 2026
+
+65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-63. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+66. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku. Starzno na początku marca, 19. armia. Numery dni w marcu są w odczycie nieczytelne. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
