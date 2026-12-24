@@ -44,7 +44,7 @@ Stefan Batory do starosty człuchowskiego, Grodno, 23 grudnia. Druk z 1889 rok
 
 ### Strażnik i jego wysepka
 
-Cztery miesiące później ziemię dostał Jakub Konewka ze Starzna. Wydawca listu uważał, że to on zawiózł psy do Grodna. [14](https://www.digitale-sammlungen.de/de/view/bsb11575756?page=141) List imienia sługi nie podaje.
+W kwietniu 1581 roku, cztery miesiące po liście o psach, ziemię dostał Jakub Konewka ze Starzna. Wydawca listu uważał, że to on zawiózł psy do Grodna. [14](https://www.digitale-sammlungen.de/de/view/bsb11575756?page=141) List imienia sługi nie podaje.
 
 W przywileju z 20 kwietnia 1581 roku stoi inna zasługa. Jakub pilnował granicy między Koroną Polską a Pomorzem. Za to dostał [włókę](https://adamzorib.github.io/czarne/slownik.html#wloka) roli i „wysepkę na końcu jeziora”, łąki za Brdą i prawo do ryb na własny stół. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -222,7 +222,7 @@ W 2004 roku strażacy z Koczały zbierali na Wielką Orkiestrę Świątecznej
 
 ### Byk, który znał drogę
 
-W hodowli pod Miastkiem żyły rude, włochate szkockie krowy. Jedna złamała nogę i miała trafić do rzeźni. Trzy siostry ze Starzna tak długo protestowały, aż dostały dwoje zwierząt w prezencie. Byk nazywał się Reks, jałówka Milka. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
+Tę historię opisała gazeta we wrześniu 2006 roku. W hodowli pod Miastkiem żyły rude, włochate szkockie krowy. Jedna złamała nogę i miała trafić do rzeźni. Trzy siostry ze Starzna tak długo protestowały, aż dostały dwoje zwierząt w prezencie. Byk nazywał się Reks, jałówka Milka. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
 Oba zwierzęta zaraz sforsowały ogrodzenie i uciekły do lasu. Ludzie mówili, że widzieli żubra, lwa, a nawet diabła. Byk znalazł się po dwóch dniach. Ojciec sióstr wziął go na smycz i poszedł z nim szukać Milki. Po kilku godzinach sam się zgubił. Reks był przyzwyczajony do niemieckiego. Gospodarz powiedział więc do niego po niemiecku, że chciałby zdążyć na ósmą do domu na kawę. Byk zaprowadził go do domu. Milkę wytropiono po tygodniu. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
@@ -331,7 +331,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1847 | 196 | Obie części wsi razem. [24](https://www.digitale-sammlungen.de/de/view/bsb11416184?page=36) |
 | 1864 | 276 | Starzno Królewskie 177, Szlacheckie 36, Schulzenwalde 63. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
 | 1867 | 283 | [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
-| 1871 | 287 | Z wybudowaniem Schulzenwalde, w którym mieszkało 58 osób. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 287 | Razem z osadą Schulzenwalde, w której mieszkało 58 osób. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 247 | Osobno Ostrówek, 48. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1895 | 257 | Osobno Ostrówek, 47. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 255 | Osobno Ostrówek, 41. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
@@ -441,7 +441,7 @@ Tu była parafia. Ksiądz przyjeżdżał do Starzna co trzecią niedzielę. [3](
 
 Sąsiednia wieś w tej samej parafii. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-**Kroniki okolicy** [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer wzdłuż jeziora
 
