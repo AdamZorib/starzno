@@ -198,7 +198,7 @@ W 1937 roku geograf podał Starzno jako przykład wsi, której wyrosła tylko 
 
 ### Rok 1945
 
-O walkach wiemy mało. Według książki o wojnie na Pomorzu pod koniec lutego 1945 roku walczono tu ciężko o każdy dom. Czytaliśmy tylko jej krótki fragment. [49](https://archive.org/details/pommern1945eines0000lind) Co stało się z mieszkańcami, nie wiemy. Jeśli ktoś ma relację z tych dni, prosimy o wiadomość.
+O walkach wiemy mało. Według książki o wojnie na Pomorzu pod koniec lutego 1945 roku walczono tu ciężko o każdy dom. Czytaliśmy tylko jej krótki fragment. [49](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk wydrukowany w 1970 roku podaje, że Starzno zajęła 19. armia dopiero na początku marca. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Co stało się z mieszkańcami, nie wiemy. Jeśli ktoś ma relację z tych dni, prosimy o wiadomość.
 
 ## Od 1945 · Strażaczki, bigos i byk Reks
 
@@ -307,6 +307,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **12 X 1933** — Szpak z litewską obrączką. [46](https://archive.org/details/mgf-darbai-t.-10.2-1936-1936)
 
 **II 1945** — Walki o wieś. [49](https://archive.org/details/pommern1945eines0000lind)
+
+**III 1945** — Wieś zajmuje 19. armia. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **14 IX 1947** — 35 rodzin polskich i 13 ukraińskich. [50](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -670,6 +672,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 62. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+63. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z 1945 roku. Starzno na początku marca, 19. armia. Numery dni w marcu są w odczycie nieczytelne. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
