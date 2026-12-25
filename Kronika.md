@@ -16,9 +16,9 @@ Opis granicy ziemi człuchowskiej w książce z 1858 roku. Jest jezioro, wsi 
 
 ### Gród na wyspie
 
-Na mapie z 1935 roku na wyspie w Jeziorze Głębokim stoi podpis „Burgwall”, czyli grodzisko. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) To zapewne ten sam punkt graniczny, co pięćset lat wcześniej. W 1896 roku zbadało ją muzeum z Gdańska. Znalazło dużo węgla dębowego, kilka zdobionych skorup, kawałek żelaza i resztki dębowych pali, które biegły do brzegu. [63](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) Kto mieszkał na wyspie, nie wiemy.
+Na mapie z 1935 roku na wyspie w Jeziorze Głębokim stoi podpis „Burgwall”, czyli grodzisko. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) To zapewne ten sam punkt graniczny, co pięćset lat wcześniej. W 1896 roku zbadało ją muzeum z Gdańska. Znalazło dużo węgla dębowego, kilka zdobionych skorup, kawałek żelaza i resztki dębowych pali, które biegły do brzegu. [66](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) Kto mieszkał na wyspie, nie wiemy.
 
-Badacz dziejów wsi Jacek Bublewicz przypuszczał, że Starzno istniało już przed 1310 rokiem i zniszczyły je wojny XV wieku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Dokumentu nie znaleźliśmy. Pewne jest, że w 1564 roku miejsce miało już nazwę, ale stało puste. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Badacz dziejów wsi Jacek Bublewicz przypuszczał, że Starzno istniało już przed 1310 rokiem i zniszczyły je wojny XV wieku. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Dokumentu nie znaleźliśmy. Podobnie pisano w 1949 roku: po wojnach późnego średniowiecza Starzno miało zarosnąć lasem, tak jak [Łękinia](https://adamzorib.github.io/lekinia/) i [Pieniężnica](https://adamzorib.github.io/pienieznica/). [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS016476_1949_001_002/page/n77/mode/1up) Pewne jest, że w 1564 roku miejsce miało już nazwę, ale stało puste. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ## 1454–1772 · Dwa psy, wysepka i pusta karczma
 
@@ -58,7 +58,7 @@ Od wysepki, czyli ostrowa, wzięła nazwę osada Ostrówek. Niemcy nazwali ją o
 
 W 1605 roku we wsi było siedmiu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur), czterech lemanów, sołtys i dwóch karczmarzy. Leman miał ziemię za służbę dla zamku. Prawie wszyscy byli luteranami. Kościół należał do parafii w [Koczale](https://adamzorib.github.io/koczala/). Ksiądz przyjeżdżał co trzecią niedzielę. [3](https://archive.org/details/slownik-11)
 
-Dzisiejszy kościół świętego Mikołaja według tradycji zbudowano w 1617 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Gmina podaje ostrożniej: koniec XVI albo początek XVII wieku. Ma drewniane ściany, dach z gontów i wieżę z baniastym hełmem. Dwa obrazy w ołtarzu namalowano na skórze. [5](https://koczala.pl/zabytki/) Napis na starszym dzwonie gazeta przełożyła tak: „Z pomocą Boga odlał mnie Gerhardo Benning – Gdańsk 1648”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+Dzisiejszy kościół świętego Mikołaja według tradycji zbudowano w 1617 roku. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Gmina podaje ostrożniej: koniec XVI albo początek XVII wieku. Ma drewniane ściany, dach z gontów i wieżę z baniastym hełmem. Dwa obrazy w ołtarzu namalowano na skórze. [5](https://koczala.pl/zabytki/) Napis na starszym dzwonie gazeta przełożyła tak: „Z pomocą Boga odlał mnie Gerhardo Benning – Gdańsk 1648”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
 ### „Karczma pusto leży”
 
@@ -106,9 +106,19 @@ W 1773 roku na Ostrówku mieszkało trzynaście osób. Miały dwa konie, czter
 
 Kolorowa linia to granica Pomorza i Prus Zachodnich. Starsen leży tuż pod nią. Mapa Schroettera. [7](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_008_VIII_Baldenburg_1796-1802_600dpi_DRMC11178009.jpg)
 
+### Gruba książka dla małej szkoły
+
+W 1823 roku wydrukowano w Królewcu starą kronikę z czasów krzyżackich. Na początku książki jest lista tych, którzy ją zamówili. Są tam księża, kupcy i szkoły. Jest też „Die Dorfschule zu Starsen”, szkoła wiejska w Starznie. Wiersz wyżej stoi proboszcz Splettstöser z Koczały. [74](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
+
+![Szkoła na liście](assets/szkola-zamawia-kronike-1823.webp)
+
+Lista tych, którzy zamówili kronikę z czasów krzyżackich. W drugim wierszu szkoła wiejska w Starznie. [74](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
+
+Na liście są też szkoły w innych wsiach z okolicy, na przykład w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/), [Słupi](https://adamzorib.github.io/slupia/) i [Strzeczonie](https://adamzorib.github.io/strzeczona/). [74](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Pewnie ktoś zamówił książki dla wszystkich naraz. Czy dzieci kiedykolwiek ją czytały, nie wiemy.
+
 ### Syn nauczyciela
 
-6 lutego 1830 roku nauczycielowi Michałowi Rookowi i jego żonie Róży urodził się syn Jan Albert. Chłopak skończył gimnazjum w Chojnicach i został księdzem. [23](https://polona.pl/preview/fd10fe43-7307-4516-9350-a644cf42462e) Maturę zdał 15 marca 1854 roku. [70](https://archive.org/details/kpbc.umk.pl.549_konitz_jahresberichtuber_1854_001_212523/page/n41)
+6 lutego 1830 roku nauczycielowi Michałowi Rookowi i jego żonie Róży urodził się syn Jan Albert. Chłopak skończył gimnazjum w Chojnicach i został księdzem. [23](https://polona.pl/preview/fd10fe43-7307-4516-9350-a644cf42462e) Maturę zdał 15 marca 1854 roku. [73](https://archive.org/details/kpbc.umk.pl.549_konitz_jahresberichtuber_1854_001_212523/page/n41)
 
 Przez dwadzieścia sześć lat był proboszczem w Wejherowie i opiekował się tamtejszą kalwarią. Założył szkołę dla dziewcząt, którą prowadziły siostry zakonne. Urzędy tak jej przeszkadzały, że 1 kwietnia 1877 roku trzeba ją było zamknąć. [23](https://polona.pl/preview/fd10fe43-7307-4516-9350-a644cf42462e)
 
@@ -116,73 +126,95 @@ Przez dwadzieścia sześć lat był proboszczem w Wejherowie i opiekował się
 
 Życiorys księdza Rooka w książce o kalwarii w Wejherowie. [23](https://polona.pl/preview/fd10fe43-7307-4516-9350-a644cf42462e)
 
+### Nitz idzie szukać pracy
+
+Andreas Nitz ze Starzna dostał wyrok za dwie kradzieże i opór wobec urzędnika. Odsiedział sześć tygodni. Potem jeszcze przez rok miała go pilnować policja. [25](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=414)
+
+Nitz powiedział, że chce poszukać pracy przy szosie w okolicy Koszalina. Urząd w [Białym Borze](https://adamzorib.github.io/bialy-bor/) dał mu na to papier. Nitz poszedł i przepadł. 30 marca 1855 roku urząd w Koszalinie ogłosił, że mimo poszukiwań nie ma go w całym powiecie. Kazał go wypatrywać policji, sołtysom i żandarmom. [25](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=414) Czy ktoś go znalazł, nie wiemy.
+
+![Nitz przepadł](assets/nitz-1855.webp)
+
+Ogłoszenie z Koszalina, 30 marca 1855 roku. W czwartym i piątym wierszu: „Andreas Nitz aus Starsen”. [25](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=414)
+
 ### Dwa Starzna
 
-Wieś była podzielona. W 1864 roku Starzno Królewskie miało 26 domów i 177 mieszkańców, Starzno Szlacheckie pięć domów i 36 mieszkańców. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) Około 1870 roku połączono je w jedną gminę. [1](https://pl.wikipedia.org/wiki/Starzno) Pocztę przywożono zza granicy prowincji, z Rummelsburga, dzisiejszego Miastka. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up)
+Wieś była podzielona. W 1864 roku Starzno Królewskie miało 26 domów i 177 mieszkańców, Starzno Szlacheckie pięć domów i 36 mieszkańców. [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) Około 1870 roku połączono je w jedną gminę. [1](https://pl.wikipedia.org/wiki/Starzno) Pocztę przywożono zza granicy prowincji, z Rummelsburga, dzisiejszego Miastka. [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up)
 
-W wojnie z Austrią w 1866 roku ciężko ranny został żołnierz Johann Meyer ze Starzna. [26](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=155)
+W wojnie z Austrią w 1866 roku ciężko ranny został żołnierz Johann Meyer ze Starzna. [27](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=155)
 
 ## 1871–1918 · Ferie, zapałki i siedmioro właścicieli
 
 ### Najwięcej ludzi
 
-1 grudnia 1871 roku w Starznie było 287 osób. Więcej nie naliczono tu już nigdy. Większość, 190, urodziła się na miejscu. Wśród starszych niż dziesięć lat czytać i pisać umiało 176 osób, a nie umiało tylko osiemnaście. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+1 grudnia 1871 roku w Starznie było 287 osób. Więcej nie naliczono tu już nigdy. Większość, 190, urodziła się na miejscu. Wśród starszych niż dziesięć lat czytać i pisać umiało 176 osób, a nie umiało tylko osiemnaście. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
 ### Ferie
 
-Emil Hinz uczył się w najwyższej klasie gimnazjum w Chojnicach. Na ferie przyjechał do rodziców. 8 sierpnia 1876 roku poszedł się kąpać i utonął. Szkoła napisała o tym w rocznym sprawozdaniu. Dodała, że był pilny i że budził „najlepsze nadzieje”. [29](https://www.digitale-sammlungen.de/de/view/bsb11351717?page=38)
+Emil Hinz uczył się w najwyższej klasie gimnazjum w Chojnicach. Na ferie przyjechał do rodziców. 8 sierpnia 1876 roku poszedł się kąpać i utonął. Szkoła napisała o tym w rocznym sprawozdaniu. Dodała, że był pilny i że budził „najlepsze nadzieje”. [30](https://www.digitale-sammlungen.de/de/view/bsb11351717?page=38)
 
 ![„Bei seinen Eltern”](assets/maturzysta1876.webp)
 
-Sprawozdanie gimnazjum w Chojnicach. [29](https://www.digitale-sammlungen.de/de/view/bsb11351717?page=38)
+Sprawozdanie gimnazjum w Chojnicach. [30](https://www.digitale-sammlungen.de/de/view/bsb11351717?page=38)
 
-W tym samym roku Hinz nazywał się tutejszy nauczyciel. Rok później posada znów była wolna. [28](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=62) [30](https://archive.org/details/pbc.gda.pl.Nr_49_75177) Czy był to ojciec Emila, nie wiemy.
+W tym samym roku Hinz nazywał się tutejszy nauczyciel. Rok później posada znów była wolna. [29](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=62) [31](https://archive.org/details/pbc.gda.pl.Nr_49_75177) Czy był to ojciec Emila, nie wiemy.
 
-W 1887 roku uczył Franz Balzer, urodzony 2 grudnia 1851 roku. Zawodu nauczył się w seminarium w Kościerzynie. Miał jedną klasę i 65 uczniów. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
+W 1887 roku uczył Franz Balzer, urodzony 2 grudnia 1851 roku. Zawodu nauczył się w seminarium w Kościerzynie. Miał jedną klasę i 65 uczniów. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
+
+### Trzynastu na jednej liście
+
+18 maja 1885 roku sąd w Białym Borze skazał trzynastu dawnych żołnierzy z okolicy. Dwaj byli ze Starzna: gospodarz August Wollschläger i robotnik Hermann Hinz. Kara wynosiła 50 marek albo dziesięć dni aresztu. Miesiąc później sąd prosił inne urzędy, żeby ją wykonały. [32](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817)
+
+Najpewniej chodziło o to, że wyjechali z kraju bez pozwolenia. Rezerwistów za to karano. [82](https://www.digitale-sammlungen.de/de/view/bsb11439276?page=188) Dokąd pojechali i czy wrócili, nie wiemy.
+
+![Trzynastu skazanych](assets/bez-pozwolenia-1885.webp)
+
+Lista z czerwca 1885 roku. Numery 11 i 12 to August Wollschläger i Hermann Hinz ze Starzna. [32](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817)
 
 ### Siedmioro właścicieli
 
-Między 1882 a 1885 rokiem Ostrówek zmieniał właściciela raz po raz. Badacz wyliczył siedem nazwisk: Bedau, Haacke, Metz, Röseler, Miche, Sorsky i Bertha von Bosse. [14](https://www.digitale-sammlungen.de/de/view/bsb11575756?page=141) Ostatnia, baronowa von Bosse, nie utrzymała majątku. W styczniu 1888 roku poszedł na licytację, a w 1894 roku jeszcze raz. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689735) [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_066_246753)
+Między 1882 a 1885 rokiem Ostrówek zmieniał właściciela raz po raz. Badacz wyliczył siedem nazwisk: Bedau, Haacke, Metz, Röseler, Miche, Sorsky i Bertha von Bosse. [14](https://www.digitale-sammlungen.de/de/view/bsb11575756?page=141) Ostatnia, baronowa von Bosse, nie utrzymała majątku. W styczniu 1888 roku poszedł na licytację, a w 1894 roku jeszcze raz. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689735) [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_066_246753)
+
+Inni wyjeżdżali za pracą. Około 1890 roku policzono, że ze Starzna jeździ na sezon, głównie do Saksonii, dziewięć osób na 247 mieszkańców. [81](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 ### Hinz wraca do ognia
 
-15 sierpnia 1892 roku wieś się paliła. Gospodarz Hinz szukał w płonącym domu żony i dziecka. Oni byli już bezpieczni na zewnątrz. Spadł na niego strop. Gazeta pisała, że nie wiadomo, czy przeżyje. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n2/mode/1up)
+15 sierpnia 1892 roku wieś się paliła. Gospodarz Hinz szukał w płonącym domu żony i dziecka. Oni byli już bezpieczni na zewnątrz. Spadł na niego strop. Gazeta pisała, że nie wiadomo, czy przeżyje. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n2/mode/1up)
 
 ![Pięć zagród](assets/pozar1892.webp)
 
-Wiadomość z 16 sierpnia w gazecie z Grudziądza. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n2/mode/1up)
+Wiadomość z 16 sierpnia w gazecie z Grudziądza. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n2/mode/1up)
 
-Druga gazeta podała przyczynę. Ogień wyszedł ze stodoły Lietza, gdzie dzieci bawiły się zapałkami. Spłonęło siedem zagród. Pierwsza pisała o pięciu. Ubezpieczenie miało tylko dwóch gospodarzy. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77405730/page/n1/mode/1up)
+Druga gazeta podała przyczynę. Ogień wyszedł ze stodoły Lietza, gdzie dzieci bawiły się zapałkami. Spłonęło siedem zagród. Pierwsza pisała o pięciu. Ubezpieczenie miało tylko dwóch gospodarzy. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77405730/page/n1/mode/1up)
 
-W kwietniu 1893 roku spłonęło kolejnych osiem budynków. Gazeta przypomniała wtedy, że w sierpniu zginął „ojciec siedmiorga nieodchowanych dzieci”. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72243185/page/n1/mode/1up) Nazwiska nie podała. Najpewniej chodziło o Hinza.
+W kwietniu 1893 roku spłonęło kolejnych osiem budynków. Gazeta przypomniała wtedy, że w sierpniu zginął „ojciec siedmiorga nieodchowanych dzieci”. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72243185/page/n1/mode/1up) Nazwiska nie podała. Najpewniej chodziło o Hinza.
 
 ![„Ojciec siedmiorga dzieci”](assets/pozar1893.webp)
 
-Wiadomość o drugim pożarze przypomina pierwszy. Gazeta z Torunia, 3 maja. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72243185/page/n1/mode/1up)
+Wiadomość o drugim pożarze przypomina pierwszy. Gazeta z Torunia, 3 maja. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72243185/page/n1/mode/1up)
 
 ### O temperamentach
 
-4 października 1898 roku katoliccy nauczyciele z Prus Zachodnich zjechali się w Malborku. Na sali było około czterystu osób. Pierwszy referat wygłosił Lougear, nauczyciel ze Starzna. Mówił o temperamentach dzieci i o tym, jak z nimi postępować. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296) Na początku 1914 roku inny nauczyciel ze Starzna, Willwohl, należał do towarzystwa, które badało Kaszuby. [43](https://archive.org/details/pbc.gda.pl.Vereins_fur_Kaschubische_Volkskunde_5)
+4 października 1898 roku katoliccy nauczyciele z Prus Zachodnich zjechali się w Malborku. Na sali było około czterystu osób. Pierwszy referat wygłosił Lougear, nauczyciel ze Starzna. Mówił o temperamentach dzieci i o tym, jak z nimi postępować. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296) Na początku 1914 roku inny nauczyciel ze Starzna, Willwohl, należał do towarzystwa, które badało Kaszuby. [45](https://archive.org/details/pbc.gda.pl.Vereins_fur_Kaschubische_Volkskunde_5)
 
 ### Pola pod las
 
-Między 1905 a 1910 rokiem gmina zmalała z 1740 hektarów do 959. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Słabe grunty kupiło państwo i posadziło na nich las. Mieszkańców zostało 213. [1](https://pl.wikipedia.org/wiki/Starzno) [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+Między 1905 a 1910 rokiem gmina zmalała z 1740 hektarów do 959. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Słabe grunty kupiło państwo i posadziło na nich las. Mieszkańców zostało 213. [1](https://pl.wikipedia.org/wiki/Starzno) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 ## 1918–1945 · Lód, ptak i puste miejsce w książkach
 
 ### Kruchy lód
 
-W marcu 1925 roku dwaj bracia weszli na lód Jeziora Starzeńskiego. Mieli dziesięć i trzynaście lat i byli synami gospodarza Mischnika. Lód był już spróchniały. Na pomoc pobiegła ich dziewiętnastoletnia siostra i też wpadła. Ją sąsiedzi z trudem wyciągnęli. Chłopców nie uratowano. [44](https://www.digitale-sammlungen.de/de/view/bsb00085863?page=205)
+W marcu 1925 roku dwaj bracia weszli na lód Jeziora Starzeńskiego. Mieli dziesięć i trzynaście lat i byli synami gospodarza Mischnika. Lód był już spróchniały. Na pomoc pobiegła ich dziewiętnastoletnia siostra i też wpadła. Ją sąsiedzi z trudem wyciągnęli. Chłopców nie uratowano. [46](https://www.digitale-sammlungen.de/de/view/bsb00085863?page=205)
 
 ![„Das morsche Eis”](assets/lod1925.webp)
 
-Spróchniały lód. Gazeta z Monachium, 28 marca 1925 roku. [44](https://www.digitale-sammlungen.de/de/view/bsb00085863?page=205)
+Spróchniały lód. Gazeta z Monachium, 28 marca 1925 roku. [46](https://www.digitale-sammlungen.de/de/view/bsb00085863?page=205)
 
-O tej śmierci napisano na pierwszej stronie gazety w Monachium. [44](https://www.digitale-sammlungen.de/de/view/bsb00085863?page=205)
+O tej śmierci napisano na pierwszej stronie gazety w Monachium. [46](https://www.digitale-sammlungen.de/de/view/bsb00085863?page=205)
 
 ### Trzydzieścioro ośmioro dzieci
 
-W 1927 roku jedyny nauczyciel uczył 38 dzieci. Wśród nich było pięcioro ewangelików. [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) Szkoła stała za wsią, przy drodze na zachód. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+W 1927 roku jedyny nauczyciel uczył 38 dzieci. Wśród nich było pięcioro ewangelików. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) Szkoła stała za wsią, przy drodze na zachód. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
 
 ![Wieś, dwór i wyspa](assets/mapa1935.webp)
 
@@ -190,67 +222,87 @@ Starsen nad jeziorem, Engsee przy szosie, a na wyspie w dużym jeziorze podpis
 
 ### Obrączka F 7820
 
-12 października 1933 roku P. Krause, zapewne nauczyciel, znalazł w Starznie szpaka z obrączką. Miała numer F 7820. Trzy miesiące wcześniej młodego ptaka złapano w sieć na litewskim wybrzeżu, na przylądku Ventė, 330 kilometrów stąd. Wiadomość przekazało poselstwo Litwy w Niemczech. [46](https://archive.org/details/mgf-darbai-t.-10.2-1936-1936)
+12 października 1933 roku P. Krause, zapewne nauczyciel, znalazł w Starznie szpaka z obrączką. Miała numer F 7820. Trzy miesiące wcześniej młodego ptaka złapano w sieć na litewskim wybrzeżu, na przylądku Ventė, 330 kilometrów stąd. Wiadomość przekazało poselstwo Litwy w Niemczech. [48](https://archive.org/details/mgf-darbai-t.-10.2-1936-1936)
 
 ### Wieś z jednej strony
 
-W 1937 roku geograf podał Starzno jako przykład wsi, której wyrosła tylko połowa. Zagrody stoją zwartym rzędem po jednej stronie drogi. Po drugiej jest jezioro. [47](https://archive.org/details/dalv-11)
+W 1937 roku geograf podał Starzno jako przykład wsi, której wyrosła tylko połowa. Zagrody stoją zwartym rzędem po jednej stronie drogi. Po drugiej jest jezioro. [49](https://archive.org/details/dalv-11)
 
 ### Rok 1945
 
-O walkach wiemy mało. Według książki o wojnie na Pomorzu pod koniec lutego 1945 roku walczono tu ciężko o każdy dom. Czytaliśmy tylko jej krótki fragment. [49](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk wydrukowany w 1970 roku podaje, że Starzno zajęła 19. armia dopiero na początku marca. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) 4 marca depesza z Londynu wymieniła „Starsen” i „Gross Peterkau”, czyli [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/), wśród zajętych miejscowości. [64](https://archive.org/details/BNA_S001181802_19450304N11129) Co stało się z mieszkańcami, nie wiemy. Jeśli ktoś ma relację z tych dni, prosimy o wiadomość.
+O walkach wiemy mało. Według książki o wojnie na Pomorzu pod koniec lutego 1945 roku walczono tu ciężko o każdy dom. Czytaliśmy tylko jej krótki fragment. [51](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk wydrukowany w 1970 roku podaje, że Starzno zajęła 19. armia dopiero na początku marca. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) 4 marca depesza z Londynu wymieniła „Starsen” i „Gross Peterkau”, czyli [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/), wśród zajętych miejscowości. [67](https://archive.org/details/BNA_S001181802_19450304N11129) Co stało się z mieszkańcami, nie wiemy. Jeśli ktoś ma relację z tych dni, prosimy o wiadomość.
 
 ## Od 1945 · Strażaczki, bigos i byk Reks
 
 ### Czterdzieści osiem rodzin
 
-We wrześniu 1947 roku mieszkało tu 35 rodzin polskich i 13 ukraińskich, przesiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [50](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+We wrześniu 1947 roku mieszkało tu 35 rodzin polskich i 13 ukraińskich, przesiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [52](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 ### Kawa w remizie
 
-8 marca 1994 roku, w Dniu Kobiet, strażacy zaprosili panie na kawę do remizy. „Żony nie chciały nas puszczać do straży, dopóki same się nie zapiszą”, wspominał prezes Stanisław Jarocki. No i się zapisały. W 2000 roku była to jedyna kobieca drużyna w powiecie. Dowodziła Ewa Dunda z Ostrówka. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) Dwa miesiące później ta sama gazeta znalazła dziewczęcą drużynę w Pietrzykowie i napisała, że to ona jest „prawdopodobnie jedyna”. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
+8 marca 1994 roku, w Dniu Kobiet, strażacy zaprosili panie na kawę do remizy. „Żony nie chciały nas puszczać do straży, dopóki same się nie zapiszą”, wspominał prezes Stanisław Jarocki. No i się zapisały. W 2000 roku była to jedyna kobieca drużyna w powiecie. Dowodziła Ewa Dunda z Ostrówka. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) Dwa miesiące później ta sama gazeta znalazła dziewczęcą drużynę w Pietrzykowie i napisała, że to ona jest „prawdopodobnie jedyna”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
 
-Kiedy pod wsią zapalił się las, mężczyzn akurat nie było. Strażaczki ruszyły same. „Zanim przyjechaliśmy, pożar był już ugaszony”, przyznał prezes. Najmłodsza miała szesnaście lat, najstarsza czterdzieści pięć. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) W 1996 roku na zawodach w Sławnie zepsuła im się motopompa. Cztery lata później w Gniewinie były siódme na dwanaście drużyn. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
+Kiedy pod wsią zapalił się las, mężczyzn akurat nie było. Strażaczki ruszyły same. „Zanim przyjechaliśmy, pożar był już ugaszony”, przyznał prezes. Najmłodsza miała szesnaście lat, najstarsza czterdzieści pięć. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) W 1996 roku na zawodach w Sławnie zepsuła im się motopompa. Cztery lata później w Gniewinie były siódme na dwanaście drużyn. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
+
+### Wałkiem w tekturowego mężczyznę
+
+Telefony założono we wsi dopiero na przełomie 1999 i 2000 roku. Mieszkańcy sami doprowadzili wodę do świetlicy i zrobili w niej ogrzewanie. Brakowało jeszcze dobrej drogi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59874)
+
+W lipcu 2001 roku w Koczale był turniej sołectw. Rzucano między innymi wałkiem w tekturowego mężczyznę, aż się połamał. Wygrały dzieci z Krakowa, które były w Starznie na koloniach. Prawdziwi mieszkańcy Starzna zajęli dalsze miejsce. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
+
+### Szukając prawdziwego faceta
+
+W 2001 roku ogólnopolskie pismo napisało, że w Starznie rządzą kobiety. Coś w tym było. Kobieta była sołtysem, strażaczki gasiły pożary, a we wsi mieszkała chyba jedyna ministrantka w powiecie. Gazeta z Człuchowa wysłała więc dwoje reporterów, żeby znaleźli tu jakichś chłopów. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608)
+
+Zaczęli od sklepu. Sklepowa obdzwoniła wszystkich, którzy mogliby bronić honoru mężczyzn. Przyszło dwóch, w tym jeden z żoną. „W Starznie nie ma prawdziwych mężczyzn”, powiedział ten drugi. Sam był z Ostrówka. Ktoś zażartował, że kobiety to tylko kosztowny dodatek. Żona na niego spojrzała i zamilkł. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608)
+
+Najwięcej do powiedzenia miał leśniczy, który mieszkał tu od dwóch miesięcy. „Nie wszystkie stanowiska w Starznie są obsadzone przez kobiety”, zapewnił. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608)
 
 ### Dokąd nie poszły prosięta
 
-Pod koniec 2000 roku spółka Poldanor chciała zbudować koło wsi fermę na piętnaście tysięcy prosiąt. Protestowali sąsiedzi z gminy Miastko i część mieszkańców okolicy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59941) Firma zrezygnowała. „Nie chcieliśmy się kłócić z samorządem miasteckim”, tłumaczył jej przedstawiciel w marcu 2001 roku. Wtedy chciała już budować koło [Łękini](https://adamzorib.github.io/lekinia/). [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
+Pod koniec 2000 roku spółka Poldanor chciała zbudować koło wsi fermę na piętnaście tysięcy prosiąt. Protestowali sąsiedzi z gminy Miastko i część mieszkańców okolicy. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59941) Firma zrezygnowała. „Nie chcieliśmy się kłócić z samorządem miasteckim”, tłumaczył jej przedstawiciel w marcu 2001 roku. Wtedy chciała już budować koło Łękini. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
 
-Kuźnia we wsi robiła już wtedy płoty i balustrady zamiast podków. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) We wrześniu 2003 roku radni gminy wsiedli na rowery i objechali wsie, także Starzno. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+Kuźnia we wsi robiła już wtedy płoty i balustrady zamiast podków. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Wiosną 2003 roku Starzno miało najmłodszego sołtysa w powiecie. Miał 24 lata. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) We wrześniu radni gminy wsiedli na rowery i objechali wsie, także Starzno. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
 
 ### Hostia w wozie strażackim
 
-W 2004 roku strażacy z Koczały zbierali na Wielką Orkiestrę Świątecznej Pomocy. Za złotówkę można było przejechać się wozem strażackim. Przed kościołem w Starznie podszedł do nich ksiądz. Nie miał hostii, bez której nie odprawi mszy. Pojechali po nią do Koczały i zdążyli wrócić na nabożeństwo. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81970)
+W 2004 roku strażacy z Koczały zbierali na Wielką Orkiestrę Świątecznej Pomocy. Za złotówkę można było przejechać się wozem strażackim. Przed kościołem w Starznie podszedł do nich ksiądz. Nie miał hostii, bez której nie odprawi mszy. Pojechali po nią do Koczały i zdążyli wrócić na nabożeństwo. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81970)
+
+### Trzeba zapytać komendanta
+
+Nad jeziorem obozowali latem młodzi strażacy z całego województwa. W sierpniu 2006 roku było ich około stu, mieli od 11 do 16 lat. Uczyli się ratować ludzi, pływać i maszerować. Przy wejściu stała warta. Dziennikarza wypytała, po co przyszedł, i kazała czekać na komendanta. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630)
 
 ### Byk, który znał drogę
 
-Tę historię opisała gazeta we wrześniu 2006 roku. W hodowli pod Miastkiem żyły rude, włochate szkockie krowy. Jedna złamała nogę i miała trafić do rzeźni. Trzy siostry ze Starzna tak długo protestowały, aż dostały dwoje zwierząt w prezencie. Byk nazywał się Reks, jałówka Milka. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
+Tę historię opisała gazeta we wrześniu 2006 roku. W hodowli pod Miastkiem żyły rude, włochate szkockie krowy. Jedna złamała nogę i miała trafić do rzeźni. Trzy siostry ze Starzna tak długo protestowały, aż dostały dwoje zwierząt w prezencie. Byk nazywał się Reks, jałówka Milka. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
-Oba zwierzęta zaraz sforsowały ogrodzenie i uciekły do lasu. Ludzie mówili, że widzieli żubra, lwa, a nawet diabła. Byk znalazł się po dwóch dniach. Ojciec sióstr wziął go na smycz i poszedł z nim szukać Milki. Po kilku godzinach sam się zgubił. Reks był przyzwyczajony do niemieckiego. Gospodarz powiedział więc do niego po niemiecku, że chciałby zdążyć na ósmą do domu na kawę. Byk zaprowadził go do domu. Milkę wytropiono po tygodniu. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
+Oba zwierzęta zaraz sforsowały ogrodzenie i uciekły do lasu. Ludzie mówili, że widzieli żubra, lwa, a nawet diabła. Byk znalazł się po dwóch dniach. Ojciec sióstr wziął go na smycz i poszedł z nim szukać Milki. Po kilku godzinach sam się zgubił. Reks był przyzwyczajony do niemieckiego. Gospodarz powiedział więc do niego po niemiecku, że chciałby zdążyć na ósmą do domu na kawę. Byk zaprowadził go do domu. Milkę wytropiono po tygodniu. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
 ### Bigos na ołtarz
 
-Jesienią 2007 roku wieś urządziła święto pieczonego ziemniaka. Były pierogi, bigos i kiszka kaszubska, bieg z sadzeniakiem i występ chóru. Zbierano pieniądze na odnowienie ołtarza. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) Kosztowało ponad 25 tysięcy złotych. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266) Rok później biskup poświęcił odnowioną ambonę i chrzcielnicę. Darczyńcom dziękuje tablica po polsku i po niemiecku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580)
+Jesienią 2007 roku wieś urządziła święto pieczonego ziemniaka. Były pierogi, bigos i kiszka kaszubska, bieg z sadzeniakiem i występ chóru. Zbierano pieniądze na odnowienie ołtarza. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) Kosztowało ponad 25 tysięcy złotych. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266) Rok później biskup poświęcił odnowioną ambonę i chrzcielnicę. Darczyńcom dziękuje tablica po polsku i po niemiecku. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580)
 
 ![Koło Ostrówka](assets/ostrowek2008.webp)
 
 Okolica dawnego Engsee, niedaleko Jeziora Głębokiego. Fot. geo573, CC BY 3.0, Wikimedia Commons. [6](https://commons.wikimedia.org/wiki/File:Ostr%C3%B3wek,_krajobraz_w_s%C4%85siedztwie_Jeziora_G%C5%82%C4%99bokiego_-_panoramio.jpg)
 
+Na jednym z trawników stał tamtej jesieni wiatrak z drwalem. Kiedy wiało, drwal piłował brzozowy pień. Gazeta podpisała zdjęcie: „Kiedy nie wieje, pilarz ma wolne”. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
+
 ### Kubuś
 
-W 2008 roku strażacy jeździli fordem z 1975 roku. Przyjechał z niemieckiego Bad Saarow i miał na imię Kubuś. „Psuje się tylko, jak stoi, dlatego trzeba nim jeździć”, mówił naczelnik. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82509)
+W 2008 roku strażacy jeździli fordem z 1975 roku. Przyjechał z niemieckiego Bad Saarow i miał na imię Kubuś. „Psuje się tylko, jak stoi, dlatego trzeba nim jeździć”, mówił naczelnik. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82509)
 
 ### Czyj jest ten ośrodek?
 
-Na początku 2010 roku Starzno spisało, co ma i czego mu brakuje. Miało zakład kowalstwa artystycznego, przetwórnię drobiu, szkółkę leśną i sklep z punktem pocztowym. W środku wsi od lat niszczał ośrodek wypoczynkowy straży pożarnej. Mieszkańcy nie wiedzieli nawet, do kogo należy. [68](https://koczala-bip2.alfatv.pl/pobierz/715)
+Na początku 2010 roku Starzno spisało, co ma i czego mu brakuje. Miało zakład kowalstwa artystycznego, przetwórnię drobiu, szkółkę leśną i sklep z punktem pocztowym. W środku wsi od lat niszczał ośrodek wypoczynkowy straży pożarnej. Mieszkańcy nie wiedzieli nawet, do kogo należy. [71](https://koczala-bip2.alfatv.pl/pobierz/715)
 
-Zapisano też drobiazgi. Tablice przy drogach podawały nazwę wsi w różnych wersjach. Nie było kierunkowskazu do Dźwierzna. [68](https://koczala-bip2.alfatv.pl/pobierz/715)
+Zapisano też drobiazgi. Tablice przy drogach podawały nazwę wsi w różnych wersjach. Nie było kierunkowskazu do Dźwierzna. [71](https://koczala-bip2.alfatv.pl/pobierz/715)
 
 ### Dzisiaj
 
-W 2021 roku naliczono tu 162 osoby, zapewne razem z Ostrówkiem. [4](https://www.polskawliczbach.pl/wies_Starzno) W samej wsi mieszka około stu. [1](https://pl.wikipedia.org/wiki/Starzno) W lesie, około dwóch kilometrów od wsi, leży głaz, który ma dziewięć i pół metra w obwodzie. Dziennikarka ostrzegała, że bez pomocy miejscowych trudno go znaleźć. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Plan wsi z 2010 roku wymienia głaz, pomnik przyrody, półtora kilometra od Starzna w stronę Dźwierzna. [68](https://koczala-bip2.alfatv.pl/pobierz/715) To najpewniej ten sam.
+W 2021 roku naliczono tu 162 osoby, zapewne razem z Ostrówkiem. [4](https://www.polskawliczbach.pl/wies_Starzno) W samej wsi mieszka około stu. [1](https://pl.wikipedia.org/wiki/Starzno) W lesie, około dwóch kilometrów od wsi, leży głaz, który ma dziewięć i pół metra w obwodzie. Dziennikarka ostrzegała, że bez pomocy miejscowych trudno go znaleźć. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Plan wsi z 2010 roku wymienia głaz, pomnik przyrody, półtora kilometra od Starzna w stronę Dźwierzna. [71](https://koczala-bip2.alfatv.pl/pobierz/715) To najpewniej ten sam.
 
-Nadleśnictwo Miastko ma na liście pomników przyrody głaz o takim samym obwodzie, w leśnictwie Niesiłowo. Pewnie więc wszystkie trzy opisy mówią o jednym kamieniu. Chroni się go od 1972 roku. Ma prawie półtora metra wysokości. [69](https://www.gov.pl/attachment/b3c148d6-dc44-4bcd-be9f-9db22b35f181)
+Nadleśnictwo Miastko ma na liście pomników przyrody głaz o takim samym obwodzie, w leśnictwie Niesiłowo. Pewnie więc wszystkie trzy opisy mówią o jednym kamieniu. Chroni się go od 1972 roku. Ma prawie półtora metra wysokości. [72](https://www.gov.pl/attachment/b3c148d6-dc44-4bcd-be9f-9db22b35f181)
 
 ## Kalendarium
 
@@ -272,9 +324,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 IV 1609** — Zygmunt III potwierdza nadanie dla strażnika. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**1617** — Tradycyjna data budowy kościoła. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932)
+**1617** — Tradycyjna data budowy kościoła. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932)
 
-**1648** — Dzwon z Gdańska. [5](https://koczala.pl/zabytki/) [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+**1648** — Dzwon z Gdańska. [5](https://koczala.pl/zabytki/) [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
 **1664** — „Karczma pusto leży”. [17](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
@@ -290,47 +342,55 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 IV 1795** — Michael Forckel kupuje Ostrówek. [14](https://www.digitale-sammlungen.de/de/view/bsb11575756?page=141)
 
+**1823** — Szkoła w Starznie zamawia kronikę. [74](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
+
 **6 II 1830** — Rodzi się przyszły ksiądz Jan Albert Rook. [23](https://polona.pl/preview/fd10fe43-7307-4516-9350-a644cf42462e)
+
+**30 III 1855** — Urząd szuka Andreasa Nitza. [25](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=414)
 
 **ok. 1870** — Dwa Starzna stają się jedną gminą. [1](https://pl.wikipedia.org/wiki/Starzno)
 
-**1 XII 1871** — 287 mieszkańców. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+**1 XII 1871** — 287 mieszkańców. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
-**8 VIII 1876** — Tonie uczeń Emil Hinz. [29](https://www.digitale-sammlungen.de/de/view/bsb11351717?page=38)
+**8 VIII 1876** — Tonie uczeń Emil Hinz. [30](https://www.digitale-sammlungen.de/de/view/bsb11351717?page=38)
 
-**1887** — Franz Balzer uczy 65 dzieci. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
+**18 V 1885** — Wyrok na dwóch dawnych żołnierzy ze Starzna. [32](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817)
 
-**9 I 1888** — Ostrówek idzie na licytację. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689735)
+**1887** — Franz Balzer uczy 65 dzieci. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
 
-**15 VIII 1892** — Pożar wsi. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n2/mode/1up)
+**9 I 1888** — Ostrówek idzie na licytację. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689735)
 
-**27 IV 1893** — Drugi pożar. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72243185/page/n1/mode/1up)
+**15 VIII 1892** — Pożar wsi. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n2/mode/1up)
 
-**4 X 1898** — W Malborku nauczyciel Lougear mówi o temperamentach dzieci. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296)
+**27 IV 1893** — Drugi pożar. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72243185/page/n1/mode/1up)
 
-**III 1925** — Dwaj bracia toną pod lodem. [44](https://www.digitale-sammlungen.de/de/view/bsb00085863?page=205)
+**4 X 1898** — W Malborku nauczyciel Lougear mówi o temperamentach dzieci. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296)
 
-**1 V 1927** — Jeden nauczyciel, 38 dzieci. [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+**III 1925** — Dwaj bracia toną pod lodem. [46](https://www.digitale-sammlungen.de/de/view/bsb00085863?page=205)
+
+**1 V 1927** — Jeden nauczyciel, 38 dzieci. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
 **30 IX 1928** — Ostrówek włączony do gminy. [2](https://de.wikipedia.org/wiki/Starzno)
 
-**12 X 1933** — Szpak z litewską obrączką. [46](https://archive.org/details/mgf-darbai-t.-10.2-1936-1936)
+**12 X 1933** — Szpak z litewską obrączką. [48](https://archive.org/details/mgf-darbai-t.-10.2-1936-1936)
 
-**II 1945** — Walki o wieś. [49](https://archive.org/details/pommern1945eines0000lind)
+**II 1945** — Walki o wieś. [51](https://archive.org/details/pommern1945eines0000lind)
 
-**III 1945** — Wieś zajmuje 19. armia. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**III 1945** — Wieś zajmuje 19. armia. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
-**14 IX 1947** — 35 rodzin polskich i 13 ukraińskich. [50](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**14 IX 1947** — 35 rodzin polskich i 13 ukraińskich. [52](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**8 III 1994** — Powstaje kobieca drużyna strażacka. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
+**8 III 1994** — Powstaje kobieca drużyna strażacka. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
 
-**III 2001** — Firma nie chce już fermy koło Starzna, wybiera okolice Łękini. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
+**III 2001** — Firma nie chce już fermy koło Starzna, wybiera okolice Łękini. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
 
-**2006** — Gazeta opisuje byka Reksa. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
+**IX 2001** — Reporterzy szukają we wsi mężczyzn. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608)
 
-**2007** — Święto pieczonego ziemniaka i odnowiony ołtarz. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266)
+**2006** — Gazeta opisuje byka Reksa. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
-**X 2008** — Biskup święci ambonę i chrzcielnicę. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580)
+**2007** — Święto pieczonego ziemniaka i odnowiony ołtarz. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266)
+
+**X 2008** — Biskup święci ambonę i chrzcielnicę. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580)
 
 ## Liczby, nazwy, osoby
 
@@ -341,18 +401,18 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1847 | 196 | Obie części wsi razem. [24](https://www.digitale-sammlungen.de/de/view/bsb11416184?page=36) |
-| 1864 | 276 | Starzno Królewskie 177, Szlacheckie 36, Schulzenwalde 63. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
-| 1867 | 283 | [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
-| 1871 | 287 | Razem z osadą Schulzenwalde, w której mieszkało 58 osób. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
-| 1885 | 247 | Osobno Ostrówek, 48. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
-| 1895 | 257 | Osobno Ostrówek, 47. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
-| 1905 | 255 | Osobno Ostrówek, 41. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
-| 1910 | 213 | Osobno Ostrówek, 47. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
-| 1925 | 192 | Z Ostrówkiem i lasami, w granicach z 1929 roku, 276. [48](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [2](https://de.wikipedia.org/wiki/Starzno) |
-| 1933 | 251 | Już z Ostrówkiem. [48](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 250 | Z Ostrówkiem. [48](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1864 | 276 | Starzno Królewskie 177, Szlacheckie 36, Schulzenwalde 63. [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
+| 1867 | 283 | [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 287 | Razem z osadą Schulzenwalde, w której mieszkało 58 osób. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1885 | 247 | Osobno Ostrówek, 48. [33](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1895 | 257 | Osobno Ostrówek, 47. [41](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 255 | Osobno Ostrówek, 41. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
+| 1910 | 213 | Osobno Ostrówek, 47. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1925 | 192 | Z Ostrówkiem i lasami, w granicach z 1929 roku, 276. [50](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [2](https://de.wikipedia.org/wiki/Starzno) |
+| 1933 | 251 | Już z Ostrówkiem. [50](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 250 | Z Ostrówkiem. [50](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2002 | 141 | 46 gospodarstw domowych, zapewne z Ostrówkiem. [4](https://www.polskawliczbach.pl/wies_Starzno) |
-| 2009 | 105 | Sama wieś, koniec roku. W Ostrówku 40 osób. [68](https://koczala-bip2.alfatv.pl/pobierz/715) |
+| 2009 | 105 | Sama wieś, koniec roku. W Ostrówku 40 osób. [71](https://koczala-bip2.alfatv.pl/pobierz/715) |
 | 2021 | 162 | Zapewne z Ostrówkiem. [4](https://www.polskawliczbach.pl/wies_Starzno) |
 | 2025 | 102 | Sama wieś, 31 grudnia. [1](https://pl.wikipedia.org/wiki/Starzno) |
 
@@ -386,9 +446,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Jan Albert Rook** — ksiądz, urodzony w 1830 roku
 
+**Andreas Nitz** — poszedł szukać pracy i przepadł, 1855 rok
+
 **Johann Meyer** — żołnierz, ciężko ranny w 1866 roku
 
 **Emil Hinz** — uczeń, utonął w 1876 roku
+
+**August Wollschläger i Hermann Hinz** — dawni żołnierze, skazani w 1885 roku
 
 **Bertha von Bosse** — właścicielka Ostrówka, zlicytowana
 
@@ -408,11 +472,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Gdzie szukać śladów rodziny?
 
-Szukaj zestawu *Starsen, Kreis Schlochau*. W starszych papierach są *Königlich Starsen* i *Adelig Starsen*, czyli część królewska i szlachecka. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) Ostrówek to *Engsee*. [1](https://pl.wikipedia.org/wiki/Starzno) Nie myl wsi ze Starzynem koło Pucka.
+Szukaj zestawu *Starsen, Kreis Schlochau*. W starszych papierach są *Königlich Starsen* i *Adelig Starsen*, czyli część królewska i szlachecka. [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) Ostrówek to *Engsee*. [1](https://pl.wikipedia.org/wiki/Starzno) Nie myl wsi ze Starzynem koło Pucka.
 
-W 1910 roku urząd stanu cywilnego był na miejscu (*Standesamt Starsen*). Katolicy należeli do parafii w Koczale (*Flötenstein*), ewangelicy do Pietrzykowa (*Groß Peterkau*). [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Pocztę wożono z Miastka (*Rummelsburg*), a od 1889 roku ze Świeszyna (*Schwessin*). [34](https://www.digitale-sammlungen.de/de/view/bsb11481055?page=172)
+W 1910 roku urząd stanu cywilnego był na miejscu (*Standesamt Starsen*). Katolicy należeli do parafii w Koczale (*Flötenstein*), ewangelicy do Pietrzykowa (*Groß Peterkau*). [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Pocztę wożono z Miastka (*Rummelsburg*), a od 1889 roku ze Świeszyna (*Schwessin*). [36](https://www.digitale-sammlungen.de/de/view/bsb11481055?page=172)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [66](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [69](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -424,7 +488,7 @@ Dotknij punktu na mapie, aby poznać jego związek ze Starznem. Możesz przełą
 
 ### Starzno (Starsen)
 
-Zagrody stoją po jednej stronie drogi. Po drugiej jest jezioro. [47](https://archive.org/details/dalv-11)
+Zagrody stoją po jednej stronie drogi. Po drugiej jest jezioro. [49](https://archive.org/details/dalv-11)
 
 ### Ostrówek (Engsee)
 
@@ -436,11 +500,11 @@ Gród na wyspie, w opisie granicy z XV wieku „Burgwall w Deprsku”. [9](ht
 
 ### Nadleśnictwo (Schulzenwalde)
 
-Najpierw kilka gospodarstw na uboczu, w 1871 roku pięć domów i 58 osób. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Na mapie z 1935 roku jest tu nadleśnictwo. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+Najpierw kilka gospodarstw na uboczu, w 1871 roku pięć domów i 58 osób. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Na mapie z 1935 roku jest tu nadleśnictwo. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
 
 ### Świeszyno (Schwessin)
 
-Już Pomorze. Od 1889 roku stąd przychodziła poczta. [34](https://www.digitale-sammlungen.de/de/view/bsb11481055?page=172)
+Już Pomorze. Od 1889 roku stąd przychodziła poczta. [36](https://www.digitale-sammlungen.de/de/view/bsb11481055?page=172)
 
 ### Dźwierzno (Darsen)
 
@@ -452,7 +516,7 @@ Tu była parafia. Ksiądz przyjeżdżał do Starzna co trzecią niedzielę. [3](
 
 ### Łękinia (Lanken)
 
-Sąsiednia wieś w tej samej parafii. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+Sąsiednia wieś w tej samej parafii. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 **Kroniki okolicy** [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Łąkie](https://adamzorib.github.io/lakie/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Rudniki](https://adamzorib.github.io/rudniki/) · [Biały Bór](https://adamzorib.github.io/bialy-bor/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -466,11 +530,11 @@ Tak nazywa się wzgórze za zachodnim końcem jeziora. Skąd ta nazwa, źródła
 
 ### Szkoła (Sch.)
 
-Stała poza wsią, przy drodze na zachód. W 1927 roku miała 38 uczniów. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+Stała poza wsią, przy drodze na zachód. W 1927 roku miała 38 uczniów. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
 ### Kościół (Kirche)
 
-Drewniany, blisko wody. Wokół cmentarz dwóch wyznań. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+Drewniany, blisko wody. Wokół cmentarz dwóch wyznań. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
 ### Rozstaje (Wegkreuz)
 
@@ -488,11 +552,11 @@ Gdzieś tutaj był ostrów, czyli wysepka strażnika z 1581 roku. Dokładnego 
 
 Starzno, bis 1945 Starsen, liegt am Südufer des Starsener Sees. Gleich dahinter verlief jahrhundertelang die Grenze zu Pommern. [7](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_008_VIII_Baldenburg_1796-1802_600dpi_DRMC11178009.jpg) 1564 ließ der Hauptmann Stanislaus Latalski das wüste Dorf durch den Schulzen Peter Koneffka neu anlegen. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) 1580 bekam König Stephan Bathory in Grodno zwei Jagdhunde aus Schlochau. Er behielt einen. [13](https://www.digitale-sammlungen.de/de/view/bsb11575756?page=145) Vier Monate später erhielt Jacob Koneffka für die Bewachung der Landesgrenze eine Hufe und „ein Werderchen“ am Ende des Sees. Daraus wurde Engsee, heute Ostrówek. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [14](https://www.digitale-sammlungen.de/de/view/bsb11575756?page=141)
 
-Am 15. August 1892 brannte das Dorf. Der Bauer Hinz suchte im brennenden Haus Frau und Kind, die schon in Sicherheit waren. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n2/mode/1up) Im März 1925 ertranken zwei Brüder Mischnik im See, ihre Schwester wurde gerettet. [44](https://www.digitale-sammlungen.de/de/view/bsb00085863?page=205)
+Am 15. August 1892 brannte das Dorf. Der Bauer Hinz suchte im brennenden Haus Frau und Kind, die schon in Sicherheit waren. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n2/mode/1up) Im März 1925 ertranken zwei Brüder Mischnik im See, ihre Schwester wurde gerettet. [46](https://www.digitale-sammlungen.de/de/view/bsb00085863?page=205)
 
-Einwohner: 287 im Jahr 1871, 213 im Jahr 1910, 250 im Jahr 1939 mit Engsee. [27](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [48](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+Einwohner: 287 im Jahr 1871, 213 im Jahr 1910, 250 im Jahr 1939 mit Engsee. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [50](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
-Zur Familienforschung: Standesamt Starsen, katholische Pfarrei Flötenstein, evangelische Pfarrei Groß Peterkau. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Über das Kriegsende wissen wir sehr wenig. Berichte sind willkommen.
+Zur Familienforschung: Standesamt Starsen, katholische Pfarrei Flötenstein, evangelische Pfarrei Groß Peterkau. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Über das Kriegsende wissen wir sehr wenig. Berichte sind willkommen.
 
 ## Źródła i opracowania
 
@@ -570,143 +634,179 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 24. [Topographisch-statistisch-historisches Lexikon von Deutschland, 1847](https://www.digitale-sammlungen.de/de/view/bsb11416184?page=36) · DE  
    Starsen: wieś z kościołem filialnym, 20 domów i 179 osób, druga część 3 domy i 17 osób. — Tekst rozpoznany maszynowo · XII 2026
 
-25. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, Danzig 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) · DE  
+25. [Amts-Blatt der preußischen Regierung zu Köslin, 1855](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=414) · DE  
+   S. 218, nr 672: Andreas Nitz ze Starsen, dwie kradzieże i opór, poszedł szukać pracy pod Koszalinem i przepadł. Ogłoszenie z 30 III 1855. — Odczyt ze skanu · XII 2026
+
+26. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, Danzig 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) · DE  
    S. 144–145, nr 297–298 (obrazy n229–n230): Adl. Starsen, dobra lemańskie, 36 osób; Kgl. Starsen, wieś, 26 domów, 177 osób. — Odczyt ze skanu · XII 2026
 
-26. [Königlich Preußischer Staats-Anzeiger, 28 VII 1866, lista strat](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=155) · DE  
+27. [Königlich Preußischer Staats-Anzeiger, 28 VII 1866, lista strat](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=155) · DE  
    Muszkieter Johann Meyer I. ze Starsen, ciężko ranny w wojnie z Austrią. — Tekst rozpoznany maszynowo · XII 2026
 
-27. [Die Gemeinden und Gutsbezirke des Preussischen Staates, t. 1, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+28. [Die Gemeinden und Gutsbezirke des Preussischen Staates, t. 1, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 86 (obraz 500): 34 domy, 287 osób 1 XII 1871, 283 w 1867 r., wyznania, umiejętność czytania. — Odczyt ze skanu · XII 2026
 
-28. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1876](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=62) · DE  
+29. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1876](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=62) · DE  
    Lista nauczycieli zatwierdzonych: nr 39 Hinz, Starsen, na stałe. — Tekst rozpoznany maszynowo · XII 2026
 
-29. [Programm des Königlichen Gymnasiums in Conitz, rok szkolny 1876/77](https://www.digitale-sammlungen.de/de/view/bsb11351717?page=38) · DE  
+30. [Programm des Königlichen Gymnasiums in Conitz, rok szkolny 1876/77](https://www.digitale-sammlungen.de/de/view/bsb11351717?page=38) · DE  
    Obraz 38: uczeń najwyższej klasy Emil Hinz utonął w kąpieli 8 VIII 1876 przy Starsen, w ferie u rodziców. — Odczyt ze skanu · XII 2026
 
-30. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 49, 1877](https://archive.org/details/pbc.gda.pl.Nr_49_75177) · DE  
+31. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 49, 1877](https://archive.org/details/pbc.gda.pl.Nr_49_75177) · DE  
    Znów wolna posada nauczyciela w Starsen. — Tekst rozpoznany maszynowo · XII 2026
 
-31. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+32. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1885](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817) · DE  
+   Wyrok na rezerwistów, wśród nich August Wollschläger, gospodarz, i Hermann Hinz, robotnik, ze Starsen: 50 marek albo 10 dni aresztu. W druku § 369, najpewniej pomyłka zamiast 360. — Odczyt ze skanu · XII 2026
+
+33. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
    S. 160–161, nr 76 (obrazy 174–175): 1740 ha, 32 domy, 247 osób; Engsee na s. 162–163, nr 98. — Odczyt ze skanu · XII 2026
 
-32. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up) · DE  
+34. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up) · DE  
    S. 119, nr 33: jednoklasowa szkoła katolicka, 65 uczniów, nauczyciel Franz Balzer, urodzony 2 XII 1851, seminarium w Kościerzynie 1872. — Odczyt ze skanu · XII 2026
 
-33. [Danziger Zeitung, nr 16723, 20 X 1887](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689735) · DE  
+35. [Danziger Zeitung, nr 16723, 20 X 1887](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689735) · DE  
    Przymusowa licytacja dóbr Engsee (425 ha) baronowej Berthy von Bosse z Gr. Lichterfelde, termin 9 I 1888 w Baldenburgu. — Tekst rozpoznany maszynowo · XII 2026
 
-34. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1889](https://www.digitale-sammlungen.de/de/view/bsb11481055?page=172) · DE  
+36. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1889](https://www.digitale-sammlungen.de/de/view/bsb11481055?page=172) · DE  
    Od 9 IV 1889 (data ogłoszenia) Starsen, Engsee i Darsen Mühle dostają pocztę ze Schwessin zamiast z Rummelsburga. — Tekst rozpoznany maszynowo · XII 2026
 
-35. [Der Gesellige (Graudenz), nr 192, 18 VIII 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n2/mode/1up) · DE  
+37. [Der Gesellige (Graudenz), nr 192, 18 VIII 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n2/mode/1up) · DE  
    Pożar 15 VIII 1892: 5 zagród i 11 budynków, gospodarz Hinz ciężko poparzony, gdy szukał żony i dziecka. — Odczyt ze skanu · XII 2026
 
-36. [Thorner Zeitung, nr 201, 28 VIII 1892](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77405730/page/n1/mode/1up) · DE  
+38. [Thorner Zeitung, nr 201, 28 VIII 1892](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77405730/page/n1/mode/1up) · DE  
    Ten sam pożar: dzieci z zapałkami w stodole Lietza, 7 zagród, także naczelnika gminy, ubezpieczonych tylko dwóch gospodarzy. — Odczyt ze skanu · XII 2026
 
-37. [Thorner Ostdeutsche Zeitung, 3 V 1893](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72243185/page/n1/mode/1up) · DE  
+39. [Thorner Ostdeutsche Zeitung, 3 V 1893](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72243185/page/n1/mode/1up) · DE  
    Drugi pożar, w czwartek 27 IV 1893, od zagrody Mischnicka: 8 budynków. W sierpniu 1892 r. zginął „Mann, Vater von sieben unerzogenen Kindern”. — Odczyt ze skanu · XII 2026
 
-38. [Der Gesellige, nr 66, 20 III 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_066_246753) · DE  
+40. [Der Gesellige, nr 66, 20 III 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_066_246753) · DE  
    Druga przymusowa licytacja gruntów w Engsee i Starsen, 475 ha, termin 28 V 1894 w Baldenburgu. — Tekst rozpoznany maszynowo · XII 2026
 
-39. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+41. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
    S. 158–159, nr 76 (obrazy 174–175): 1739,7 ha, 34 domy, 257 osób; Engsee nr 98. — Odczyt ze skanu · XII 2026
 
-40. [Der Gesellige, nr 235, 7 X 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296) · DE  
+42. [Der Gesellige, nr 235, 7 X 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296) · DE  
    Zjazd katolickich nauczycieli Prus Zachodnich w Malborku, 3–5 X 1898: pierwszy referat miał Lougear ze Starsen, o temperamentach dzieci. — Tekst rozpoznany maszynowo · XII 2026
 
-41. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
+43. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
    S. 114–115, nr 79: 1740 ha, 35 domów, 255 osób, 40 ewangelików i 215 katolików, w tym Schulzenwalde 48 osób; Engsee nr 104. — Odczyt ze skanu · XII 2026
 
-42. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
+44. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
    S. 54–55, nr 79 (obrazy n63–n64): 958,7 ha, 31 domów, 213 osób, wszyscy z językiem niemieckim; Engsee nr 104 (n65). — Odczyt ze skanu · XII 2026
 
-43. [Verein für kaschubische Volkskunde, Vereinsnachrichten nr 5, XI 1909, z dołączoną listą członków na 1 I 1914](https://archive.org/details/pbc.gda.pl.Vereins_fur_Kaschubische_Volkskunde_5) · DE  
+45. [Verein für kaschubische Volkskunde, Vereinsnachrichten nr 5, XI 1909, z dołączoną listą członków na 1 I 1914](https://archive.org/details/pbc.gda.pl.Vereins_fur_Kaschubische_Volkskunde_5) · DE  
    Lista z 1914 r. (obrazy n8 i n10): nauczyciel Willwohl, Starsen. W 1909 r. (obraz n5) uczył jeszcze w Karpnie. — Tekst rozpoznany maszynowo · XII 2026
 
-44. [AZ am Abend (Allgemeine Zeitung, Monachium), nr 109, 28 III 1925](https://www.digitale-sammlungen.de/de/view/bsb00085863?page=205) · DE  
+46. [AZ am Abend (Allgemeine Zeitung, Monachium), nr 109, 28 III 1925](https://www.digitale-sammlungen.de/de/view/bsb00085863?page=205) · DE  
    Dwaj synowie gospodarza Mischnika, 10 i 13 lat, utonęli pod lodem jeziora, siostrę uratowali sąsiedzi. — Odczyt ze skanu · XII 2026
 
-45. [Wykaz szkół powszechnych, Grenzmark Posen-Westpreußen, stan na 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) · DE  
+47. [Wykaz szkół powszechnych, Grenzmark Posen-Westpreußen, stan na 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) · DE  
    S. 78, nr 410 (obraz n85): katolicka szkoła w Starsen, jedna klasa, 38 dzieci, jeden nauczyciel. — Odczyt ze skanu · XII 2026
 
-46. [Rocznik ornitologiczny uniwersytetu w Kownie, t. 10, 1936](https://archive.org/details/mgf-darbai-t.-10.2-1936-1936) · PL  
+48. [Rocznik ornitologiczny uniwersytetu w Kownie, t. 10, 1936](https://archive.org/details/mgf-darbai-t.-10.2-1936-1936) · PL  
    S. 208–209 (obrazy n10–n11), poz. 40: młody szpak z obrączką F 7820, złapany na przylądku Ventė 6 VII 1933, znaleziony w Starsen 12 X 1933 przez P. Krausego, 330 km dalej. — Tekst rozpoznany maszynowo · XII 2026
 
-47. [Deutsches Archiv für Landes- und Volksforschung 1, 1937](https://archive.org/details/dalv-11) · DE  
+49. [Deutsches Archiv für Landes- und Volksforschung 1, 1937](https://archive.org/details/dalv-11) · DE  
    Starsen jako przykład wsi, która mogła urosnąć tylko w połowie: zwarty rząd zagród po lądowej stronie drogi, bo po drugiej jest jezioro. — Tekst rozpoznany maszynowo · XII 2026
 
-48. [M. Rademacher, Deutsche Verwaltungsgeschichte, Kreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+50. [M. Rademacher, Deutsche Verwaltungsgeschichte, Kreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Starsen: 192 mieszkańców w 1925, 251 w 1933, 250 w 1939 r. — Opracowanie wtórne · odczyt XII 2026
 
-49. [B. Lindenblatt, Pommern 1945](https://archive.org/details/pommern1945eines0000lind) · DE  
+51. [B. Lindenblatt, Pommern 1945](https://archive.org/details/pommern1945eines0000lind) · DE  
    Koniec lutego 1945: ciężka walka o domy w Starsen. Czytano tylko fragment z wyszukiwarki, książka jest zamknięta. — Tekst rozpoznany maszynowo · XII 2026
 
-50. [R. Drozd, Ludność ukraińska na Ziemiach Odzyskanych, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+52. [R. Drozd, Ludność ukraińska na Ziemiach Odzyskanych, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    Obraz 241: Starzno w 1947 r., 35 rodzin polskich i 13 ukraińskich (27,1%). — Odczyt ze skanu · XII 2026
 
-51. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) · PL  
+53. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) · PL  
    „Jedyna w powiecie” kobieca drużyna OSP w Starznie, założona 8 III 1994. — Tekst rozpoznany maszynowo · XII 2026
 
-52. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 39 (100), IX 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) · PL  
+54. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 VIII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59874) · PL  
+   Sołtys Mirosława Graca o telefonach i drodze. — Tekst rozpoznany maszynowo · XII 2026
+
+55. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 39 (100), IX 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) · PL  
    „Szukałam wioski prawdziwej”: reportaż, ciekawostki, głaz, jezioro lobeliowe, „Starzno w datach” za J. Bublewiczem. — Tekst rozpoznany maszynowo · XII 2026
 
-53. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 48 (109), 1 XII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59941) · PL  
+56. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 48 (109), 1 XII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59941) · PL  
    Protest przeciw fermie na 15 tys. prosiąt. — Tekst rozpoznany maszynowo · XII 2026
 
-54. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577) · PL  
+57. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577) · PL  
    Firma rezygnuje z fermy w Starznie. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
+58. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
    Sesja rady gminy na rowerach, trasa przez Starzno. — Tekst rozpoznany maszynowo · XII 2026
 
-56. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 XII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81970) · PL  
+59. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 XII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81970) · PL  
    Kwestujący wożą wozem strażackim hostię z Koczały do Starzna, żeby ksiądz mógł odprawić mszę. — Tekst rozpoznany maszynowo · XII 2026
 
-57. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631) · PL  
+60. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631) · PL  
    „Trzy siostry i żubry”: szkocki byk uciekł do lasu i wyprowadził zbłąkanego człowieka. — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052) · PL  
+61. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052) · PL  
    „Wędrując po powiecie”: dzwon Gerharda Benninga z 1648 r., letnicy, droga. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) · PL  
+62. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) · PL  
    Święto pieczonego ziemniaka na renowację ołtarza. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266) · PL  
+63. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266) · PL  
    Sprostowanie: odnowienie ołtarza kosztowało ponad 25 tys. zł. — Tekst rozpoznany maszynowo · XII 2026
 
-61. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 V 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82509) · PL  
+64. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 V 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82509) · PL  
    Wóz strażacki „Kubuś”, ford transit z 1975 r., dar gminy Bad Saarow. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) · PL  
+65. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) · PL  
    Biskup Edward Dajczak święci odnowioną ambonę i chrzcielnicę; dwujęzyczna tablica dla darczyńców. — Tekst rozpoznany maszynowo · XII 2026
 
-63. [Verhandlungen des Westpreußischen Provinzial-Landtages 20, 1897, sprawozdanie muzeum prowincjonalnego](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) · DE  
+66. [Verhandlungen des Westpreußischen Provinzial-Landtages 20, 1897, sprawozdanie muzeum prowincjonalnego](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) · DE  
    S. 199: grodzisko na wyspie w jeziorze Deeper koło Klein Peterkau, resztki mostu palowego; pomógł pastor Gerner. — Odczyt ze skanu · XII 2026
 
-64. [Crítica (Buenos Aires), 4 III 1945](https://archive.org/details/BNA_S001181802_19450304N11129) · DE  
+67. [Crítica (Buenos Aires), 4 III 1945](https://archive.org/details/BNA_S001181802_19450304N11129) · DE  
    Depesza Reutera: wojska Rokossowskiego zajęły Miastko, Starsen i Gross Peterkau. — Odczyt ze skanu · XII 2026
 
-65. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 XII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) · PL  
+68. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 XII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) · PL  
    „Nasze sołectwo”: Pietrzykowo u progu XXI wieku, cztery drużyny strażackie. — Tekst rozpoznany maszynowo · XII 2026
 
-66. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+69. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-67. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+70. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku. Starzno na początku marca, 19. armia. Numery dni w marcu są w odczycie nieczytelne. — Tekst rozpoznany maszynowo · XII 2026
 
-68. [Plan Odnowy Miejscowości Starzno i Ostrówek, załącznik do uchwały Rady Gminy Koczała z 31 III 2010](https://koczala-bip2.alfatv.pl/pobierz/715) · PL  
+71. [Plan Odnowy Miejscowości Starzno i Ostrówek, załącznik do uchwały Rady Gminy Koczała z 31 III 2010](https://koczala-bip2.alfatv.pl/pobierz/715) · PL  
    Zakłady we wsi, ośrodek nad jeziorem, głaz, tablice przy drogach, liczba mieszkańców na koniec 2009 roku. — Sprawdzono ze źródłem · XII 2026
 
-69. [Formy ochrony przyrody w Nadleśnictwie Miastko, stan na 30 IX 2026](https://www.gov.pl/attachment/b3c148d6-dc44-4bcd-be9f-9db22b35f181) · PL  
+72. [Formy ochrony przyrody w Nadleśnictwie Miastko, stan na 30 IX 2026](https://www.gov.pl/attachment/b3c148d6-dc44-4bcd-be9f-9db22b35f181) · PL  
    Tabela pomników przyrody: głaz w leśnictwie Niesiłowo, gmina Koczała. — Sprawdzono ze źródłem · XII 2026
 
-70. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1854](https://archive.org/details/kpbc.umk.pl.549_konitz_jahresberichtuber_1854_001_212523/page/n41) · DE  
+73. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1854](https://archive.org/details/kpbc.umk.pl.549_konitz_jahresberichtuber_1854_001_212523/page/n41) · DE  
    S. 18: maturzyści, 15 marca oraz 24 i 25 lipca 1854. — Odczyt ze skanu · XII 2026
+
+74. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
+   S. XXXI, wykaz zamawiających: „Die Dorfschule zu Starsen”, wyżej proboszcz Splettstöser z Flötenstein. — Odczyt ze skanu · XII 2026
+
+75. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 36 (149), 7 IX 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608) · PL  
+   Reportaż „Starzno. Szukając prawdziwego faceta”. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+76. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 30 (143), 27 VII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601) · PL  
+   Turniej sołectw w Koczale: wygrali krakowianie wypoczywający w Starznie. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+77. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, V 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) · PL  
+   Lista sołtysów gminy Koczała; sołtys Starzna, 24 lata, najmłodszy w powiecie. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+78. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 34, 25 VIII 2006, s. 5](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81630) · PL  
+   „Wakacje z wężem w dłoni”: obóz młodych strażaków nad Jeziorem Starzneńskim. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+79. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) · PL  
+   „Kiedy nie wieje, pilarz ma wolne”: wiatrak z drwalem na trawniku w Starznie. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+80. [„Lasy a krajobraz nadmorski”, Jantar, 1949](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS016476_1949_001_002/page/n77/mode/1up) · PL  
+   Po wojnach późnego średniowiecza osady zarosły lasem, wśród nich „Łękinia, Pieniężnica, Starzno (pow. Człuchów)”. — Tekst rozpoznany maszynowo · XII 2026
+
+81. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI: Starsen, 247 mieszkańców, 9 osób wyjeżdżających do pracy (3,6 procent). — Odczyt ze skanu · XII 2026
+
+82. [Strafgesetzbuch für das Deutsche Reich, nowe brzmienie, 1876](https://www.digitale-sammlungen.de/de/view/bsb11439276?page=188) · DE  
+   § 360 nr 3: kara dla rezerwistów, którzy wyjeżdżają z kraju bez pozwolenia. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
