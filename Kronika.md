@@ -80,7 +80,7 @@ Sześciu gospodarzy i siódme miejsce puste. Druk z 1935 roku. [18](https://p
 
 ### Narzeczona
 
-4 stycznia 1714 roku Jerzy Gehrke przyniósł do zamku w Człuchowie umowę. Kupował od rodziców dobra Brda i miał się żenić z Anną Marią Mixen, córką wolnego gospodarza ze Starzna. Rodzice pilnowali, żeby majątek nie wyszedł z rodu. Dla przyszłej synowej zrobili wyjątek. Nawet gdyby została sama i bez dzieci, miała zatrzymać Brdę do śmierci. [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+4 stycznia 1714 roku Jerzy Gehrke przyniósł do zamku w [Człuchowie](https://adamzorib.github.io/czluchow/) umowę. Kupował od rodziców dobra Brda i miał się żenić z Anną Marią Mixen, córką wolnego gospodarza ze Starzna. Rodzice pilnowali, żeby majątek nie wyszedł z rodu. Dla przyszłej synowej zrobili wyjątek. Nawet gdyby została sama i bez dzieci, miała zatrzymać Brdę do śmierci. [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Papier, którego nie pokazał
 
