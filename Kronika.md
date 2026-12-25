@@ -16,7 +16,7 @@ Opis granicy ziemi człuchowskiej w książce z 1858 roku. Jest jezioro, wsi 
 
 ### Gród na wyspie
 
-Na mapie z 1935 roku na wyspie w Jeziorze Głębokim stoi podpis „Burgwall”, czyli grodzisko. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) To zapewne ten sam punkt graniczny, co pięćset lat wcześniej. W 1896 roku zbadało ją muzeum z Gdańska. Znalazło dużo węgla dębowego, kilka zdobionych skorup, kawałek żelaza i resztki dębowych pali, które biegły do brzegu. [62](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) Kto mieszkał na wyspie, nie wiemy.
+Na mapie z 1935 roku na wyspie w Jeziorze Głębokim stoi podpis „Burgwall”, czyli grodzisko. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) To zapewne ten sam punkt graniczny, co pięćset lat wcześniej. W 1896 roku zbadało ją muzeum z Gdańska. Znalazło dużo węgla dębowego, kilka zdobionych skorup, kawałek żelaza i resztki dębowych pali, które biegły do brzegu. [63](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) Kto mieszkał na wyspie, nie wiemy.
 
 Badacz dziejów wsi Jacek Bublewicz przypuszczał, że Starzno istniało już przed 1310 rokiem i zniszczyły je wojny XV wieku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Dokumentu nie znaleźliśmy. Pewne jest, że w 1564 roku miejsce miało już nazwę, ale stało puste. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -52,13 +52,13 @@ W przywileju z 20 kwietnia 1581 roku stoi inna zasługa. Jakub pilnował gran
 
 Przywilej dla Jakuba Konewki. Na dole „ein Werderchen”, czyli wysepka, „na końcu jeziora”. Druk z 1935 roku. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Od wysepki, czyli ostrowa, wzięła nazwę osada Ostrówek. Niemcy nazwali ją od „końca jeziora”: Endesee, a potem Engsee. [14](https://www.digitale-sammlungen.de/de/view/bsb11575756?page=141)
+Od wysepki, czyli ostrowa, wzięła nazwę osada Ostrówek. Niemcy nazwali ją od „końca jeziora”: Endesee, a potem Engsee. [14](https://www.digitale-sammlungen.de/de/view/bsb11575756?page=141) W 1773 roku mieszkał tam zarządca Christian Regus i komornik, czyli lokator bez własnej ziemi, z żoną, trzema synami i córką. Komornik miał trzy własne owce. [14](https://www.digitale-sammlungen.de/de/view/bsb11575756?page=141)
 
 ### Co trzecia niedziela
 
 W 1605 roku we wsi było siedmiu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur), czterech lemanów, sołtys i dwóch karczmarzy. Leman miał ziemię za służbę dla zamku. Prawie wszyscy byli luteranami. Kościół należał do parafii w [Koczale](https://adamzorib.github.io/koczala/). Ksiądz przyjeżdżał co trzecią niedzielę. [3](https://archive.org/details/slownik-11)
 
-Dzisiejszy kościół świętego Mikołaja według tradycji zbudowano w 1617 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Gmina podaje ostrożniej: koniec XVI albo początek XVII wieku. Ma drewniane ściany, dach z gontów i wieżę z baniastym hełmem. Dwa obrazy w ołtarzu namalowano na skórze. [5](https://koczala.pl/zabytki/) Napis na starszym dzwonie gazeta przełożyła tak: „Z pomocą Boga odlał mnie Gerhardo Benning – Gdańsk 1648”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+Dzisiejszy kościół świętego Mikołaja według tradycji zbudowano w 1617 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Gmina podaje ostrożniej: koniec XVI albo początek XVII wieku. Ma drewniane ściany, dach z gontów i wieżę z baniastym hełmem. Dwa obrazy w ołtarzu namalowano na skórze. [5](https://koczala.pl/zabytki/) Napis na starszym dzwonie gazeta przełożyła tak: „Z pomocą Boga odlał mnie Gerhardo Benning – Gdańsk 1648”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
 ### „Karczma pusto leży”
 
@@ -198,7 +198,7 @@ W 1937 roku geograf podał Starzno jako przykład wsi, której wyrosła tylko 
 
 ### Rok 1945
 
-O walkach wiemy mało. Według książki o wojnie na Pomorzu pod koniec lutego 1945 roku walczono tu ciężko o każdy dom. Czytaliśmy tylko jej krótki fragment. [49](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk wydrukowany w 1970 roku podaje, że Starzno zajęła 19. armia dopiero na początku marca. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) 4 marca depesza z Londynu wymieniła „Starsen” i „Gross Peterkau”, czyli [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/), wśród zajętych miejscowości. [63](https://archive.org/details/BNA_S001181802_19450304N11129) Co stało się z mieszkańcami, nie wiemy. Jeśli ktoś ma relację z tych dni, prosimy o wiadomość.
+O walkach wiemy mało. Według książki o wojnie na Pomorzu pod koniec lutego 1945 roku walczono tu ciężko o każdy dom. Czytaliśmy tylko jej krótki fragment. [49](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk wydrukowany w 1970 roku podaje, że Starzno zajęła 19. armia dopiero na początku marca. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) 4 marca depesza z Londynu wymieniła „Starsen” i „Gross Peterkau”, czyli [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/), wśród zajętych miejscowości. [64](https://archive.org/details/BNA_S001181802_19450304N11129) Co stało się z mieszkańcami, nie wiemy. Jeśli ktoś ma relację z tych dni, prosimy o wiadomość.
 
 ## Od 1945 · Strażaczki, bigos i byk Reks
 
@@ -208,27 +208,29 @@ We wrześniu 1947 roku mieszkało tu 35 rodzin polskich i 13 ukraińskich, prz
 
 ### Kawa w remizie
 
-8 marca 1994 roku, w Dniu Kobiet, strażacy zaprosili panie na kawę do remizy. „Żony nie chciały nas puszczać do straży, dopóki same się nie zapiszą”, wspominał prezes Stanisław Jarocki. No i się zapisały. W 2000 roku była to jedyna kobieca drużyna w powiecie. Dowodziła Ewa Dunda z Ostrówka. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) Dwa miesiące później ta sama gazeta znalazła dziewczęcą drużynę w Pietrzykowie i napisała, że to ona jest „prawdopodobnie jedyna”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
+8 marca 1994 roku, w Dniu Kobiet, strażacy zaprosili panie na kawę do remizy. „Żony nie chciały nas puszczać do straży, dopóki same się nie zapiszą”, wspominał prezes Stanisław Jarocki. No i się zapisały. W 2000 roku była to jedyna kobieca drużyna w powiecie. Dowodziła Ewa Dunda z Ostrówka. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) Dwa miesiące później ta sama gazeta znalazła dziewczęcą drużynę w Pietrzykowie i napisała, że to ona jest „prawdopodobnie jedyna”. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
 
-Kiedy pod wsią zapalił się las, mężczyzn akurat nie było. Strażaczki ruszyły same. „Zanim przyjechaliśmy, pożar był już ugaszony”, przyznał prezes. Najmłodsza miała szesnaście lat, najstarsza czterdzieści pięć. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
+Kiedy pod wsią zapalił się las, mężczyzn akurat nie było. Strażaczki ruszyły same. „Zanim przyjechaliśmy, pożar był już ugaszony”, przyznał prezes. Najmłodsza miała szesnaście lat, najstarsza czterdzieści pięć. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) W 1996 roku na zawodach w Sławnie zepsuła im się motopompa. Cztery lata później w Gniewinie były siódme na dwanaście drużyn. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
 
 ### Dokąd nie poszły prosięta
 
 Pod koniec 2000 roku spółka Poldanor chciała zbudować koło wsi fermę na piętnaście tysięcy prosiąt. Protestowali sąsiedzi z gminy Miastko i część mieszkańców okolicy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59941) Firma zrezygnowała. „Nie chcieliśmy się kłócić z samorządem miasteckim”, tłumaczył jej przedstawiciel w marcu 2001 roku. Wtedy chciała już budować koło [Łękini](https://adamzorib.github.io/lekinia/). [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
 
+Kuźnia we wsi robiła już wtedy płoty i balustrady zamiast podków. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) We wrześniu 2003 roku radni gminy wsiedli na rowery i objechali wsie, także Starzno. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+
 ### Hostia w wozie strażackim
 
-W 2004 roku strażacy z Koczały zbierali na Wielką Orkiestrę Świątecznej Pomocy. Za złotówkę można było przejechać się wozem strażackim. Przed kościołem w Starznie podszedł do nich ksiądz. Nie miał hostii, bez której nie odprawi mszy. Pojechali po nią do Koczały i zdążyli wrócić na nabożeństwo. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81970)
+W 2004 roku strażacy z Koczały zbierali na Wielką Orkiestrę Świątecznej Pomocy. Za złotówkę można było przejechać się wozem strażackim. Przed kościołem w Starznie podszedł do nich ksiądz. Nie miał hostii, bez której nie odprawi mszy. Pojechali po nią do Koczały i zdążyli wrócić na nabożeństwo. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81970)
 
 ### Byk, który znał drogę
 
-Tę historię opisała gazeta we wrześniu 2006 roku. W hodowli pod Miastkiem żyły rude, włochate szkockie krowy. Jedna złamała nogę i miała trafić do rzeźni. Trzy siostry ze Starzna tak długo protestowały, aż dostały dwoje zwierząt w prezencie. Byk nazywał się Reks, jałówka Milka. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
+Tę historię opisała gazeta we wrześniu 2006 roku. W hodowli pod Miastkiem żyły rude, włochate szkockie krowy. Jedna złamała nogę i miała trafić do rzeźni. Trzy siostry ze Starzna tak długo protestowały, aż dostały dwoje zwierząt w prezencie. Byk nazywał się Reks, jałówka Milka. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
-Oba zwierzęta zaraz sforsowały ogrodzenie i uciekły do lasu. Ludzie mówili, że widzieli żubra, lwa, a nawet diabła. Byk znalazł się po dwóch dniach. Ojciec sióstr wziął go na smycz i poszedł z nim szukać Milki. Po kilku godzinach sam się zgubił. Reks był przyzwyczajony do niemieckiego. Gospodarz powiedział więc do niego po niemiecku, że chciałby zdążyć na ósmą do domu na kawę. Byk zaprowadził go do domu. Milkę wytropiono po tygodniu. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
+Oba zwierzęta zaraz sforsowały ogrodzenie i uciekły do lasu. Ludzie mówili, że widzieli żubra, lwa, a nawet diabła. Byk znalazł się po dwóch dniach. Ojciec sióstr wziął go na smycz i poszedł z nim szukać Milki. Po kilku godzinach sam się zgubił. Reks był przyzwyczajony do niemieckiego. Gospodarz powiedział więc do niego po niemiecku, że chciałby zdążyć na ósmą do domu na kawę. Byk zaprowadził go do domu. Milkę wytropiono po tygodniu. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
 ### Bigos na ołtarz
 
-Jesienią 2007 roku wieś urządziła święto pieczonego ziemniaka. Były pierogi, bigos i kiszka kaszubska, bieg z sadzeniakiem i występ chóru. Zbierano pieniądze na odnowienie ołtarza. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) Kosztowało ponad 25 tysięcy złotych. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266) Rok później biskup poświęcił odnowioną ambonę i chrzcielnicę. Darczyńcom dziękuje tablica po polsku i po niemiecku. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580)
+Jesienią 2007 roku wieś urządziła święto pieczonego ziemniaka. Były pierogi, bigos i kiszka kaszubska, bieg z sadzeniakiem i występ chóru. Zbierano pieniądze na odnowienie ołtarza. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) Kosztowało ponad 25 tysięcy złotych. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266) Rok później biskup poświęcił odnowioną ambonę i chrzcielnicę. Darczyńcom dziękuje tablica po polsku i po niemiecku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580)
 
 ![Koło Ostrówka](assets/ostrowek2008.webp)
 
@@ -236,11 +238,19 @@ Okolica dawnego Engsee, niedaleko Jeziora Głębokiego. Fot. geo573, CC BY 3.0, 
 
 ### Kubuś
 
-W 2008 roku strażacy jeździli fordem z 1975 roku. Przyjechał z niemieckiego Bad Saarow i miał na imię Kubuś. „Psuje się tylko, jak stoi, dlatego trzeba nim jeździć”, mówił naczelnik. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82509)
+W 2008 roku strażacy jeździli fordem z 1975 roku. Przyjechał z niemieckiego Bad Saarow i miał na imię Kubuś. „Psuje się tylko, jak stoi, dlatego trzeba nim jeździć”, mówił naczelnik. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82509)
+
+### Czyj jest ten ośrodek?
+
+Na początku 2010 roku Starzno spisało, co ma i czego mu brakuje. Miało zakład kowalstwa artystycznego, przetwórnię drobiu, szkółkę leśną i sklep z punktem pocztowym. W środku wsi od lat niszczał ośrodek wypoczynkowy straży pożarnej. Mieszkańcy nie wiedzieli nawet, do kogo należy. [68](https://koczala-bip2.alfatv.pl/pobierz/715)
+
+Zapisano też drobiazgi. Tablice przy drogach podawały nazwę wsi w różnych wersjach. Nie było kierunkowskazu do Dźwierzna. [68](https://koczala-bip2.alfatv.pl/pobierz/715)
 
 ### Dzisiaj
 
-W 2021 roku naliczono tu 162 osoby, zapewne razem z Ostrówkiem. [4](https://www.polskawliczbach.pl/wies_Starzno) W samej wsi mieszka około stu. [1](https://pl.wikipedia.org/wiki/Starzno) W lesie, około dwóch kilometrów od wsi, leży głaz, który ma dziewięć i pół metra w obwodzie. Dziennikarka ostrzegała, że bez pomocy miejscowych trudno go znaleźć. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932)
+W 2021 roku naliczono tu 162 osoby, zapewne razem z Ostrówkiem. [4](https://www.polskawliczbach.pl/wies_Starzno) W samej wsi mieszka około stu. [1](https://pl.wikipedia.org/wiki/Starzno) W lesie, około dwóch kilometrów od wsi, leży głaz, który ma dziewięć i pół metra w obwodzie. Dziennikarka ostrzegała, że bez pomocy miejscowych trudno go znaleźć. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Plan wsi z 2010 roku wymienia głaz, pomnik przyrody, półtora kilometra od Starzna w stronę Dźwierzna. [68](https://koczala-bip2.alfatv.pl/pobierz/715) To najpewniej ten sam.
+
+Nadleśnictwo Miastko ma na liście pomników przyrody głaz o takim samym obwodzie, w leśnictwie Niesiłowo. Pewnie więc wszystkie trzy opisy mówią o jednym kamieniu. Chroni się go od 1972 roku. Ma prawie półtora metra wysokości. [69](https://www.gov.pl/attachment/b3c148d6-dc44-4bcd-be9f-9db22b35f181)
 
 ## Kalendarium
 
@@ -264,7 +274,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1617** — Tradycyjna data budowy kościoła. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932)
 
-**1648** — Dzwon z Gdańska. [5](https://koczala.pl/zabytki/) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+**1648** — Dzwon z Gdańska. [5](https://koczala.pl/zabytki/) [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
 **1664** — „Karczma pusto leży”. [17](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
@@ -308,7 +318,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1945** — Walki o wieś. [49](https://archive.org/details/pommern1945eines0000lind)
 
-**III 1945** — Wieś zajmuje 19. armia. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**III 1945** — Wieś zajmuje 19. armia. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **14 IX 1947** — 35 rodzin polskich i 13 ukraińskich. [50](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -316,11 +326,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 2001** — Firma nie chce już fermy koło Starzna, wybiera okolice Łękini. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
 
-**2006** — Gazeta opisuje byka Reksa. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
+**2006** — Gazeta opisuje byka Reksa. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
-**2007** — Święto pieczonego ziemniaka i odnowiony ołtarz. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266)
+**2007** — Święto pieczonego ziemniaka i odnowiony ołtarz. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266)
 
-**X 2008** — Biskup święci ambonę i chrzcielnicę. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580)
+**X 2008** — Biskup święci ambonę i chrzcielnicę. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580)
 
 ## Liczby, nazwy, osoby
 
@@ -342,6 +352,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1933 | 251 | Już z Ostrówkiem. [48](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 250 | Z Ostrówkiem. [48](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2002 | 141 | 46 gospodarstw domowych, zapewne z Ostrówkiem. [4](https://www.polskawliczbach.pl/wies_Starzno) |
+| 2009 | 105 | Sama wieś, koniec roku. W Ostrówku 40 osób. [68](https://koczala-bip2.alfatv.pl/pobierz/715) |
 | 2021 | 162 | Zapewne z Ostrówkiem. [4](https://www.polskawliczbach.pl/wies_Starzno) |
 | 2025 | 102 | Sama wieś, 31 grudnia. [1](https://pl.wikipedia.org/wiki/Starzno) |
 
@@ -401,7 +412,7 @@ Szukaj zestawu *Starsen, Kreis Schlochau*. W starszych papierach są *Königlic
 
 W 1910 roku urząd stanu cywilnego był na miejscu (*Standesamt Starsen*). Katolicy należeli do parafii w Koczale (*Flötenstein*), ewangelicy do Pietrzykowa (*Groß Peterkau*). [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Pocztę wożono z Miastka (*Rummelsburg*), a od 1889 roku ze Świeszyna (*Schwessin*). [34](https://www.digitale-sammlungen.de/de/view/bsb11481055?page=172)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [66](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -443,7 +454,7 @@ Tu była parafia. Ksiądz przyjeżdżał do Starzna co trzecią niedzielę. [3](
 
 Sąsiednia wieś w tej samej parafii. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-**Kroniki okolicy** [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Łąkie](https://adamzorib.github.io/lakie/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Rudniki](https://adamzorib.github.io/rudniki/) · [Biały Bór](https://adamzorib.github.io/bialy-bor/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Łąkie](https://adamzorib.github.io/lakie/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Rudniki](https://adamzorib.github.io/rudniki/) · [Biały Bór](https://adamzorib.github.io/bialy-bor/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer wzdłuż jeziora
 
@@ -459,7 +470,7 @@ Stała poza wsią, przy drodze na zachód. W 1927 roku miała 38 uczniów. [8]
 
 ### Kościół (Kirche)
 
-Drewniany, blisko wody. Wokół cmentarz dwóch wyznań. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+Drewniany, blisko wody. Wokół cmentarz dwóch wyznań. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
 ### Rozstaje (Wegkreuz)
 
@@ -649,41 +660,50 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 54. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577) · PL  
    Firma rezygnuje z fermy w Starznie. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 XII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81970) · PL  
+55. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
+   Sesja rady gminy na rowerach, trasa przez Starzno. — Tekst rozpoznany maszynowo · XII 2026
+
+56. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 XII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81970) · PL  
    Kwestujący wożą wozem strażackim hostię z Koczały do Starzna, żeby ksiądz mógł odprawić mszę. — Tekst rozpoznany maszynowo · XII 2026
 
-56. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631) · PL  
+57. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631) · PL  
    „Trzy siostry i żubry”: szkocki byk uciekł do lasu i wyprowadził zbłąkanego człowieka. — Tekst rozpoznany maszynowo · XII 2026
 
-57. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052) · PL  
+58. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052) · PL  
    „Wędrując po powiecie”: dzwon Gerharda Benninga z 1648 r., letnicy, droga. — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) · PL  
+59. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) · PL  
    Święto pieczonego ziemniaka na renowację ołtarza. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266) · PL  
+60. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82266) · PL  
    Sprostowanie: odnowienie ołtarza kosztowało ponad 25 tys. zł. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 V 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82509) · PL  
+61. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 V 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82509) · PL  
    Wóz strażacki „Kubuś”, ford transit z 1975 r., dar gminy Bad Saarow. — Tekst rozpoznany maszynowo · XII 2026
 
-61. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) · PL  
+62. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) · PL  
    Biskup Edward Dajczak święci odnowioną ambonę i chrzcielnicę; dwujęzyczna tablica dla darczyńców. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Verhandlungen des Westpreußischen Provinzial-Landtages 20, 1897, sprawozdanie muzeum prowincjonalnego](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) · DE  
+63. [Verhandlungen des Westpreußischen Provinzial-Landtages 20, 1897, sprawozdanie muzeum prowincjonalnego](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) · DE  
    S. 199: grodzisko na wyspie w jeziorze Deeper koło Klein Peterkau, resztki mostu palowego; pomógł pastor Gerner. — Odczyt ze skanu · XII 2026
 
-63. [Crítica (Buenos Aires), 4 III 1945](https://archive.org/details/BNA_S001181802_19450304N11129) · DE  
+64. [Crítica (Buenos Aires), 4 III 1945](https://archive.org/details/BNA_S001181802_19450304N11129) · DE  
    Depesza Reutera: wojska Rokossowskiego zajęły Miastko, Starsen i Gross Peterkau. — Odczyt ze skanu · XII 2026
 
-64. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 XII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) · PL  
+65. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 XII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) · PL  
    „Nasze sołectwo”: Pietrzykowo u progu XXI wieku, cztery drużyny strażackie. — Tekst rozpoznany maszynowo · XII 2026
 
-65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+66. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-66. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+67. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku. Starzno na początku marca, 19. armia. Numery dni w marcu są w odczycie nieczytelne. — Tekst rozpoznany maszynowo · XII 2026
+
+68. [Plan Odnowy Miejscowości Starzno i Ostrówek, załącznik do uchwały Rady Gminy Koczała z 31 III 2010](https://koczala-bip2.alfatv.pl/pobierz/715) · PL  
+   Zakłady we wsi, ośrodek nad jeziorem, głaz, tablice przy drogach, liczba mieszkańców na koniec 2009 roku. — Sprawdzono ze źródłem · XII 2026
+
+69. [Formy ochrony przyrody w Nadleśnictwie Miastko, stan na 30 IX 2026](https://www.gov.pl/attachment/b3c148d6-dc44-4bcd-be9f-9db22b35f181) · PL  
+   Tabela pomników przyrody: głaz w leśnictwie Niesiłowo, gmina Koczała. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
