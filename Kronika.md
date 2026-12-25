@@ -108,7 +108,7 @@ Kolorowa linia to granica Pomorza i Prus Zachodnich. Starsen leży tuż pod ni�
 
 ### Syn nauczyciela
 
-6 lutego 1830 roku nauczycielowi Michałowi Rookowi i jego żonie Róży urodził się syn Jan Albert. Chłopak skończył gimnazjum w Chojnicach i został księdzem. [23](https://polona.pl/preview/fd10fe43-7307-4516-9350-a644cf42462e)
+6 lutego 1830 roku nauczycielowi Michałowi Rookowi i jego żonie Róży urodził się syn Jan Albert. Chłopak skończył gimnazjum w Chojnicach i został księdzem. [23](https://polona.pl/preview/fd10fe43-7307-4516-9350-a644cf42462e) Maturę zdał 15 marca 1854 roku. [70](https://archive.org/details/kpbc.umk.pl.549_konitz_jahresberichtuber_1854_001_212523/page/n41)
 
 Przez dwadzieścia sześć lat był proboszczem w Wejherowie i opiekował się tamtejszą kalwarią. Założył szkołę dla dziewcząt, którą prowadziły siostry zakonne. Urzędy tak jej przeszkadzały, że 1 kwietnia 1877 roku trzeba ją było zamknąć. [23](https://polona.pl/preview/fd10fe43-7307-4516-9350-a644cf42462e)
 
@@ -704,6 +704,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 69. [Formy ochrony przyrody w Nadleśnictwie Miastko, stan na 30 IX 2026](https://www.gov.pl/attachment/b3c148d6-dc44-4bcd-be9f-9db22b35f181) · PL  
    Tabela pomników przyrody: głaz w leśnictwie Niesiłowo, gmina Koczała. — Sprawdzono ze źródłem · XII 2026
+
+70. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1854](https://archive.org/details/kpbc.umk.pl.549_konitz_jahresberichtuber_1854_001_212523/page/n41) · DE  
+   S. 18: maturzyści, 15 marca oraz 24 i 25 lipca 1854. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
