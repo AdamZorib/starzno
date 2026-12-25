@@ -443,7 +443,7 @@ Tu była parafia. Ksiądz przyjeżdżał do Starzna co trzecią niedzielę. [3](
 
 Sąsiednia wieś w tej samej parafii. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-**Kroniki okolicy** [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Łąkie](https://adamzorib.github.io/lakie/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Biały Bór](https://adamzorib.github.io/bialy-bor/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Łąkie](https://adamzorib.github.io/lakie/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Rudniki](https://adamzorib.github.io/rudniki/) · [Biały Bór](https://adamzorib.github.io/bialy-bor/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer wzdłuż jeziora
 
