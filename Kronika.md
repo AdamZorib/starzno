@@ -192,6 +192,12 @@ Między 1882 a 1885 rokiem Ostrówek zmieniał właściciela raz po raz. Badacz
 
 Inni wyjeżdżali za pracą. Około 1890 roku policzono, że ze Starzna jeździ na sezon, głównie do Saksonii, dziewięć osób na 247 mieszkańców. [81](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
+### Lokal na końcu okręgu
+
+2 grudnia 1890 roku wybierano posła do parlamentu w Berlinie. Starzno głosowało w Darsen, dzisiejszym Dźwierznie. Ksiądz Welnitz z [Przechlewa](https://adamzorib.github.io/przechlewo/) i inni napisali potem skargę. Popierali liberała, a on przegrał z konserwatystą. Pisali, że Dźwierzno jest małe, ma 142 mieszkańców i leży na końcu okręgu. Starzno miało 247 i leżało bardziej w środku. Ich zdaniem lokale wybrano tak, żeby liberałom trudniej było głosować. [90](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900)
+
+Komisję parlamentu też zdziwiło, że lokal był na samym skraju okręgu. Zauważyła jednak, że okręg wyglądał tak już w 1881 roku. Zaproponowała uznać wybór za ważny. O okręgach chciała tylko zawiadomić rząd pruski. [90](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) Co było dalej, nie wiemy.
+
 ### Hinz wraca do ognia
 
 15 sierpnia 1892 roku wieś się paliła. Gospodarz Hinz szukał w płonącym domu żony i dziecka. Oni byli już bezpieczni na zewnątrz. Spadł na niego strop. Gazeta pisała, że nie wiadomo, czy przeżyje. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n2/mode/1up)
@@ -401,6 +407,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1887** — Franz Balzer uczy 65 dzieci. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n126/mode/1up)
 
 **9 I 1888** — Ostrówek idzie na licytację. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689735)
+
+**2 XII 1890** — Starzno głosuje w Dźwierznie. Po wyborach wpływa skarga. [90](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900)
 
 **15 VIII 1892** — Pożar wsi. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n2/mode/1up)
 
@@ -878,6 +886,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [„Der Gesellige”, Grudziądz, nr 4, 5 I 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4) · DE  
    Wiadomość z powiatu człuchowskiego z 3 stycznia: związek katolickich nauczycieli w Koczale — Odczyt ze skanu · XII 2026
+
+90. [Reichstag, 8. kadencja, I sesja 1890/91, druki nr 374 i 481: sprawozdania o wyborze posła von Helldorffa, Berlin, 14 III i 6 V 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) · DE  
+   Obraz 900: okręg wyborczy nr 21. Według skargi głosowano w Darsen (142 mieszkańców), a powinno się w Starsen (247), bliżej środka okręgu. Obrazy 898–899: ocena i wniosek komisji z 6 V 1891. Obrazy 85–86: kandydaci i głosy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
