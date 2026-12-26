@@ -276,7 +276,7 @@ W sierpniu 1913 roku gazeta z Torunia ogłosiła wolną posadę nauczyciela w
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 27 wpisów z miejscem Starsen w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Storsen. To 23 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 4 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1916 roku: Johann Roggenbuck. Z 1917 roku: Martin Semrau, Johann Schülke. Z 1918 roku: Bernhard Hinz. [85](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1916 roku: Johann Roggenbuck. Z 1917 roku: Martin Semrau, Johann Schülke. Z 1918 roku: Bernhard Hinz. [85](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Albert Lietz z 21. rezerwowego pułku piechoty był 15 września 1914 roku na liście zaginionych. Lista z 1 października podała, że jest ranny. W listopadzie 1915 roku to nazwisko znowu stoi wśród rannych, z innym pułkiem. [85](https://doi.org/10.5281/zenodo.18330751) Czy to wciąż ten sam człowiek, nie wiemy. Osiem dalszych wpisów ma samo „Starsen”, bez powiatu. Nie liczono ich wyżej. Przy sześciu stoi słowo „tot”. [85](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
