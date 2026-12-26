@@ -272,13 +272,15 @@ W 1937 roku geograf podał Starzno jako przykład wsi, której wyrosła tylko 
 
 ### Rok 1945
 
-O walkach wiemy mało. Według książki o wojnie na Pomorzu pod koniec lutego 1945 roku walczono tu ciężko o każdy dom. Czytaliśmy tylko jej krótki fragment. [51](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk wydrukowany w 1970 roku podaje, że Starzno zajęła 19. armia dopiero na początku marca. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) 4 marca depesza z Londynu wymieniła „Starsen” i „Gross Peterkau”, czyli [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/), wśród zajętych miejscowości. [67](https://archive.org/details/BNA_S001181802_19450304N11129) Co stało się z mieszkańcami, nie wiemy. Jeśli ktoś ma relację z tych dni, prosimy o wiadomość.
+O walkach wiemy mało. Według książki o wojnie na Pomorzu pod koniec lutego 1945 roku walczono tu ciężko o każdy dom. Czytaliśmy tylko jej krótki fragment. [51](https://archive.org/details/pommern1945eines0000lind) Kalendarz walk wydrukowany w 1970 roku podaje, że Starzno zajęła 19. armia dopiero na początku marca. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) 4 marca depesza z Londynu wymieniła „Starsen” i „Gross Peterkau”, czyli Pietrzykowo, wśród zajętych miejscowości. [67](https://archive.org/details/BNA_S001181802_19450304N11129) Co stało się z mieszkańcami, nie wiemy. Jeśli ktoś ma relację z tych dni, prosimy o wiadomość.
 
 ## Od 1945 · Strażaczki, bigos i byk Reks
 
 ### Czterdzieści osiem rodzin
 
 We wrześniu 1947 roku mieszkało tu 35 rodzin polskich i 13 ukraińskich, przesiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [52](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+Jesienią 1954 roku Starzno znalazło się w [gromadzie](https://adamzorib.github.io/czarne/slownik.html#gromada) [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/). Od 1 stycznia 1955 roku należała ona do powiatu miasteckiego. [91](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Z końcem 1959 roku ją zniesiono, a Starzno przeszło do gromady Lubkowo. [92](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
 ### Kawa w remizie
 
@@ -437,6 +439,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1945** — Wieś zajmuje 19. armia. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **14 IX 1947** — 35 rodzin polskich i 13 ukraińskich. [52](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**1954** — Starzno w gromadzie Pietrzykowo. [91](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+
+**31 XII 1959** — Starzno przechodzi do gromady Lubkowo. [92](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
 **8 III 1994** — Powstaje kobieca drużyna strażacka. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935)
 
@@ -889,6 +895,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [Reichstag, 8. kadencja, I sesja 1890/91, druki nr 374 i 481: sprawozdania o wyborze posła von Helldorffa, Berlin, 14 III i 6 V 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) · DE  
    Obraz 900: okręg wyborczy nr 21. Według skargi głosowano w Darsen (142 mieszkańców), a powinno się w Starsen (247), bliżej środka okręgu. Obrazy 898–899: ocena i wniosek komisji z 6 V 1891. Obrazy 85–86: kandydaci i głosy. — Odczyt ze skanu · XII 2026
+
+91. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 27 XI 1954, nr 17, poz. 72](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
+   S. 97: gromada Pietrzykowo z dotychczasowych gromad Pietrzykowo, Trzyniec, Starzno, Dźwierzno i Brda Pilska. W tym samym numerze: od 1 I 1955 należy do powiatu miasteckiego. — Sprawdzono ze źródłem · XII 2026
+
+92. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 16 XII 1959, nr 10, poz. 52 i 53](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) · PL  
+   Gromada Pietrzykowo zniesiona z dniem 31 XII 1959. Starzno przechodzi do gromady Lubkowo. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
