@@ -284,6 +284,8 @@ Albert Lietz z 21. rezerwowego pułku piechoty był 15 września 1914 roku na 
 
 W czerwcu 1917 roku, w czasie pierwszej wojny światowej, w Starznie wybuchł duży pożar. Spłonęły cztery domy razem ze stajniami i stodołami. Nie uratowano prawie nic. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_150_170137/page/n5) Od czego się zapaliło i czyje to były domy, gazeta nie napisała.
 
+W grudniu tego samego roku gazeta wymieniła Ostrówek wśród majątków, które niedawno zmieniły właściciela. W całym [powiecie](https://adamzorib.github.io/czluchow/#majatki1917) bardzo dużo wtedy kupowano i sprzedawano, a ceny rosły. [118](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) Kto kupił Ostrówek, nie wiemy.
+
 ## 1918–1945 · Lód, ptak i puste miejsce w książkach
 
 ### Dziesięć gęsi
@@ -1080,6 +1082,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 117. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 VIII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74580) · PL  
    S. 5: „Przy stole i na kole”, zapowiedź sesji rady gminy na rowerach. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [„Die Presse”, Toruń, nr 292, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) · DE  
+   Wiadomość z Człuchowa z 11 grudnia: handel majątkami w powiecie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
