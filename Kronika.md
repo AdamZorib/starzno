@@ -240,6 +240,10 @@ Na początku stycznia 1896 roku gazeta podała, że w [Koczale](https://adamzor
 
 W nocy na niedzielę 18 czerwca 1905 roku nad Starznem była burza. Spłonął stary dom robotników. Mury się zawaliły i przysypały cztery osoby. Kilka z nich było śmiertelnie rannych. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JG4KB7VE54ENNNW2XN53L753SVNV7POL?issuepage=16) [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KFZL2PJIJ7NI37G37K5JU7W3FEOSJAKH?issuepage=9) „Szczegółów jeszcze brak”, kończyła gazeta. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JG4KB7VE54ENNNW2XN53L753SVNV7POL?issuepage=16) Dalszego ciągu nie znaleźliśmy. Nie wiemy, kim byli ci ludzie ani ilu przeżyło.
 
+### Pola pod las
+
+Między 1905 a 1910 rokiem gmina zmalała z 1740 hektarów do 959. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Słabe grunty kupiło państwo i posadziło na nich las. Mieszkańców zostało 213. [1](https://pl.wikipedia.org/wiki/Starzno) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
 ### Listy strat
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 27 wpisów z miejscem Starsen w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Storsen. To 23 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 4 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [84](https://doi.org/10.5281/zenodo.18330751)
@@ -247,10 +251,6 @@ W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rann
 Na listach z 1916 roku: Johann Roggenbuck. Z 1917 roku: Martin Semrau, Johann Schülke. Z 1918 roku: Bernhard Hinz. [84](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Albert Lietz z 21. rezerwowego pułku piechoty był 15 września 1914 roku na liście zaginionych. Lista z 1 października podała, że jest ranny. W listopadzie 1915 roku to nazwisko znowu stoi wśród rannych, z innym pułkiem. [84](https://doi.org/10.5281/zenodo.18330751) Czy to wciąż ten sam człowiek, nie wiemy. Osiem dalszych wpisów ma samo „Starsen”, bez powiatu. Nie liczono ich wyżej. Przy sześciu stoi słowo „tot”. [84](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
-
-### Pola pod las
-
-Między 1905 a 1910 rokiem gmina zmalała z 1740 hektarów do 959. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Słabe grunty kupiło państwo i posadziło na nich las. Mieszkańców zostało 213. [1](https://pl.wikipedia.org/wiki/Starzno) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 ### Cztery domy
 
