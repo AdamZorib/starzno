@@ -248,13 +248,13 @@ Na listach z 1916 roku: Johann Roggenbuck. Z 1917 roku: Martin Semrau, Johan
 
 Albert Lietz z 21. rezerwowego pułku piechoty był 15 września 1914 roku na liście zaginionych. Lista z 1 października podała, że jest ranny. W listopadzie 1915 roku to nazwisko znowu stoi wśród rannych, z innym pułkiem. [84](https://doi.org/10.5281/zenodo.18330751) Czy to wciąż ten sam człowiek, nie wiemy. Osiem dalszych wpisów ma samo „Starsen”, bez powiatu. Nie liczono ich wyżej. Przy sześciu stoi słowo „tot”. [84](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
-### Cztery domy
-
-W czerwcu 1917 roku, w czasie pierwszej wojny światowej, w Starznie wybuchł duży pożar. Spłonęły cztery domy razem ze stajniami i stodołami. Nie uratowano prawie nic. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_150_170137/page/n5) Od czego się zapaliło i czyje to były domy, gazeta nie napisała.
-
 ### Pola pod las
 
 Między 1905 a 1910 rokiem gmina zmalała z 1740 hektarów do 959. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Słabe grunty kupiło państwo i posadziło na nich las. Mieszkańców zostało 213. [1](https://pl.wikipedia.org/wiki/Starzno) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+### Cztery domy
+
+W czerwcu 1917 roku, w czasie pierwszej wojny światowej, w Starznie wybuchł duży pożar. Spłonęły cztery domy razem ze stajniami i stodołami. Nie uratowano prawie nic. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_150_170137/page/n5) Od czego się zapaliło i czyje to były domy, gazeta nie napisała.
 
 ## 1918–1945 · Lód, ptak i puste miejsce w książkach
 
