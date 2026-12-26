@@ -196,6 +196,14 @@ Wiadomość o drugim pożarze przypomina pierwszy. Gazeta z Torunia, 3 maja. [
 
 4 października 1898 roku katoliccy nauczyciele z Prus Zachodnich zjechali się w Malborku. Na sali było około czterystu osób. Pierwszy referat wygłosił Lougear, nauczyciel ze Starzna. Mówił o temperamentach dzieci i o tym, jak z nimi postępować. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296) Na początku 1914 roku inny nauczyciel ze Starzna, Willwohl, należał do towarzystwa, które badało Kaszuby. [45](https://archive.org/details/pbc.gda.pl.Vereins_fur_Kaschubische_Volkskunde_5)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 27 wpisów z miejscem Starsen w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Storsen. To 23 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 4 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [84](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1916 roku: Johann Roggenbuck. Z 1917 roku: Martin Semrau, Johann Schülke. Z 1918 roku: Bernhard Hinz. [84](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+
+Albert Lietz z 21. rezerwowego pułku piechoty był 15 września 1914 roku na liście zaginionych. Lista z 1 października podała, że jest ranny. W listopadzie 1915 roku to nazwisko znowu stoi wśród rannych, z innym pułkiem. [84](https://doi.org/10.5281/zenodo.18330751) Czy to wciąż ten sam człowiek, nie wiemy. Osiem dalszych wpisów ma samo „Starsen”, bez powiatu. Nie liczono ich wyżej. Przy sześciu stoi słowo „tot”. [84](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ### Cztery domy
 
 W czerwcu 1917 roku, w czasie pierwszej wojny światowej, w Starznie wybuchł duży pożar. Spłonęły cztery domy razem ze stajniami i stodołami. Nie uratowano prawie nic. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_150_170137/page/n5) Od czego się zapaliło i czyje to były domy, gazeta nie napisała.
@@ -369,6 +377,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **27 IV 1893** — Drugi pożar. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72243185/page/n1/mode/1up)
 
 **4 X 1898** — W Malborku nauczyciel Lougear mówi o temperamentach dzieci. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296)
+
+**1914–1919** — Listy strat z wojny. Przy 4 nazwiskach słowo „nie żyje”. [84](https://doi.org/10.5281/zenodo.18330751)
 
 **VI 1917** — Pożar czterech domów. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_150_170137/page/n5)
 
@@ -816,6 +826,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [„Die Presse”, Toruń, nr 150, 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_150_170137/page/n5) · DE  
    Wiadomość z 27 czerwca: pożar czterech domów w Starznie — Odczyt ze skanu · XII 2026
+
+84. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 27 wpisów z miejscem Starsen, Kreis Schlochau, 23 różne nazwiska z imieniem, 4 ze słowem „tot”. Także z przekręconą nazwą, na przykład Storsen. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
