@@ -226,6 +226,8 @@ W kwietniu 1893 roku spłonęło kolejnych osiem budynków. Gazeta przypomnia�
 
 Wiadomość o drugim pożarze przypomina pierwszy. Gazeta z Torunia, 3 maja. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72243185/page/n1/mode/1up)
 
+W czerwcu 1893 roku sąd ogłosił, że Clara Prill i Mathilde Stroehlke ze Starzna zgubiły książeczki oszczędnościowe. Obie były niezamężne. Clara miała w kasie w Miastku 127 marek i 52 fenigi, Mathilde 171 marek i 37 fenigów. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HWFLCGCCRMEHDUQSGCLPH7AZGC3A5UPD?issuepage=7) [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZZ7ME7LGENX64VFFUZSAUCGNOQ26MVEU?issuepage=14) W styczniu 1894 roku sąd unieważnił stare książeczki. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZZ7ME7LGENX64VFFUZSAUCGNOQ26MVEU?issuepage=14) Czy spaliły się w jednym z pożarów, nie wiemy.
+
 ### Wypadek na Ostrówku
 
 28 września 1893 roku przed południem robotnik Spitschack pracował w stodole na Ostrówku, wysoko nad klepiskiem. Słoma usunęła się pod nim i spadł. Zginął na miejscu. Miał 28 lat. Zostawił żonę i dwoje małych dzieci. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_232_246304/page/n4)
@@ -234,13 +236,33 @@ Wiadomość o drugim pożarze przypomina pierwszy. Gazeta z Torunia, 3 maja. [
 
 Na początku stycznia 1896 roku gazeta podała, że w [Koczale](https://adamzorib.github.io/koczala/) powstał związek katolickich nauczycieli. Przewodniczącym został Lougear ze Starzna. W zarządzie byli też Wienke z [Łękini](https://adamzorib.github.io/lekinia/) i Schütt z Koczały. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4)
 
+### Młynarz do polecenia
+
+W Starznie był też młyn, a przy nim około 180 mórg ziemi. Należał do Roberta Wenzla, właściciela młyna parowego w Kluczborku na Śląsku. Prowadził go zarządca, który był młynarzem i rolnikiem. W 1897 roku zarządca musiał odejść, bo majątek sprzedano. Wenzel polecał go w gazecie innym. Pisał, że był z niego bardzo zadowolony „przez szereg lat”. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ICD3XGMYVT24ZGY4E5L52EXQBBFRF7YN?issuepage=12) Nazwiska nie podał. Nie podał też powiatu, ale drugiej wsi Starsen nie znamy. Gdzie stał młyn i kto go kupił, nie wiemy.
+
 ### O temperamentach
 
 4 października 1898 roku katoliccy nauczyciele z Prus Zachodnich zjechali się w Malborku. Na sali było około czterystu osób. Pierwszy referat wygłosił Lougear, nauczyciel ze Starzna. Mówił o temperamentach dzieci i o tym, jak z nimi postępować. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296) Na początku 1914 roku inny nauczyciel ze Starzna, Willwohl, należał do towarzystwa, które badało Kaszuby. [46](https://archive.org/details/pbc.gda.pl.Vereins_fur_Kaschubische_Volkskunde_5)
 
+### Gospodyni dla kawalera
+
+W grudniu 1904 roku Assmy, właściciel Ostrówka, szukał przez gazetę gospodyni. Miała umieć gotować, piec i dbać o pranie. To był warunek, bo sam był „nieżonaty”. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HOTSF4MDGM52V5Z7NZLURU6KNMOCBJIA?issuepage=4)
+
+W styczniu 1905 roku inna gazeta podała, że Fritz Assmy zaręczył się z Lisbeth Hellhoff. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FXGS56IQMO3J6X2EZRWLC3XDENLSE6HF?issuepage=8) W czerwcu ogłoszenie z Ostrówka dawała już pani Lisbeth Assmy. Szukała do pomocy młodej ewangeliczki, która zna się na wiejskim domu i na hodowli kur. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VDQKAIWYJETP4XWU4LNHRR5VGZWO62P3?issuepage=4)
+
 ### Czworo pod murami
 
 W nocy na niedzielę 18 czerwca 1905 roku nad Starznem była burza. Spłonął stary dom robotników. Mury się zawaliły i przysypały cztery osoby. Kilka z nich było śmiertelnie rannych. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JG4KB7VE54ENNNW2XN53L753SVNV7POL?issuepage=16) [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KFZL2PJIJ7NI37G37K5JU7W3FEOSJAKH?issuepage=9) „Szczegółów jeszcze brak”, kończyła gazeta. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JG4KB7VE54ENNNW2XN53L753SVNV7POL?issuepage=16) Dalszego ciągu nie znaleźliśmy. Nie wiemy, kim byli ci ludzie ani ilu przeżyło.
+
+### Wdowa z Little Falls
+
+W styczniu 1888 roku Jacob i Gertrude Witt sprzedali grunt w Starznie. Kupił go naczelnik gminy Mischnick. Miesiąc później sprzedał kawałki dalej: Johannowi Berndtowi oraz Franzowi i Johannowi Lietzom. Wittowie obiecali, że na swój koszt wykreślą z księgi stare długi. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WZT3I5EQLSFO75DJNCKB7A2AAAO2F6VF?issuepage=9)
+
+Po dziewiętnastu latach jeden wpis wciąż tam był: 238 marek i 52 fenigi dla rodzeństwa Berndtów. Trzej gospodarze pozwali o to Gertrude. W sierpniu 1907 roku sąd w Białym Borze wezwał ją przez gazetę na 17 października. Była już wdową. Mieszkała kiedyś w Little Falls w Ameryce Północnej, ale nowego adresu nikt nie znał. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WZT3I5EQLSFO75DJNCKB7A2AAAO2F6VF?issuepage=9) [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WZT3I5EQLSFO75DJNCKB7A2AAAO2F6VF?issuepage=10) Miejsc o tej nazwie jest w Stanach Zjednoczonych kilka. Które to było, nie wiemy.
+
+![„Dawniej w Little Falls”](assets/witt1907.webp)
+
+Trzej gospodarze ze Starzna pozywają wdowę Gertrude Witt. 20 sierpnia 1907 roku. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WZT3I5EQLSFO75DJNCKB7A2AAAO2F6VF?issuepage=9)
 
 ### Pola pod las
 
@@ -339,6 +361,8 @@ W 2001 roku ogólnopolskie pismo napisało, że w Starznie rządzą kobiety. 
 Zaczęli od sklepu. Sklepowa obdzwoniła wszystkich, którzy mogliby bronić honoru mężczyzn. Przyszło dwóch, w tym jeden z żoną. „W Starznie nie ma prawdziwych mężczyzn”, powiedział ten drugi. Sam był z Ostrówka. Ktoś zażartował, że kobiety to tylko kosztowny dodatek. Żona na niego spojrzała i zamilkł. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608)
 
 Najwięcej do powiedzenia miał leśniczy, który mieszkał tu od dwóch miesięcy. „Nie wszystkie stanowiska w Starznie są obsadzone przez kobiety”, zapewnił. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608)
+
+W maju tego samego roku gazeta napisała o konkursie Miss Wsi Pomorza w Łodzierzy koło Miastka. Zgłosiło się trzydzieści kandydatek. Mieszkanka Starzna została Miss Publiczności i drugą wicemiss. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590) Dostała między innymi dwa magnetofony, kosz wędlin, zestaw kapeluszy i robot kuchenny. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67591)
 
 ### Dokąd nie poszły prosięta
 
@@ -460,13 +484,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 IV 1893** — Drugi pożar. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72243185/page/n1/mode/1up)
 
+**VI 1893** — Dwie mieszkanki zgubiły książeczki oszczędnościowe. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HWFLCGCCRMEHDUQSGCLPH7AZGC3A5UPD?issuepage=7)
+
 **28 IX 1893** — Na Ostrówku robotnik Spitschack spada w stodole i ginie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_232_246304/page/n4)
 
 **I 1896** — Gazeta podaje, że Lougear prowadzi nowy związek nauczycieli. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4)
 
+**VI 1897** — Dawny właściciel młyna poleca swojego zarządcę. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ICD3XGMYVT24ZGY4E5L52EXQBBFRF7YN?issuepage=12)
+
 **4 X 1898** — W Malborku nauczyciel Lougear mówi o temperamentach dzieci. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296)
 
+**XII 1904** — Właściciel Ostrówka szuka gospodyni. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HOTSF4MDGM52V5Z7NZLURU6KNMOCBJIA?issuepage=4)
+
 **18 VI 1905** — W burzy pali się i wali dom robotników. Cztery osoby pod gruzami. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JG4KB7VE54ENNNW2XN53L753SVNV7POL?issuepage=16)
+
+**20 VIII 1907** — Pozew przeciw wdowie, która mieszkała w Little Falls. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WZT3I5EQLSFO75DJNCKB7A2AAAO2F6VF?issuepage=9)
 
 **1914–1919** — Listy strat z wojny. Przy 4 nazwiskach słowo „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
 
@@ -994,6 +1026,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 105. [„Die Presse”, Toruń, nr 228, IX 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_228_168474) · DE  
    Zmiany posad: nauczyciel Kallas przeniesiony ze Starsen do Siegfriedsdorf. — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 VI 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HWFLCGCCRMEHDUQSGCLPH7AZGC3A5UPD?issuepage=7) · DE  
+   S. 7, sąd wzywa posiadaczy zaginionych książeczek oszczędnościowych Clary Prill i Mathilde Stroehlke ze Starzna. — Odczyt ze skanu · XII 2026
+
+107. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 26 I 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZZ7ME7LGENX64VFFUZSAUCGNOQ26MVEU?issuepage=14) · DE  
+   S. 14, sąd w Miastku, 15 stycznia: obie książeczki są nieważne. — Odczyt ze skanu · XII 2026
+
+108. [Deutsche Tageszeitung, 19 VI 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ICD3XGMYVT24ZGY4E5L52EXQBBFRF7YN?issuepage=12) · DE  
+   S. 12, Robert Wenzel z Kluczborka poleca dawnego zarządcę: „mein ca. 180 Morg. groß. Mühlengut Starsen”. — Odczyt ze skanu · XII 2026
+
+109. [Deutsche Tageszeitung, 23 XII 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HOTSF4MDGM52V5Z7NZLURU6KNMOCBJIA?issuepage=4) · DE  
+   S. 4, ogłoszenie: Assmy, „Rittergut Engsee”, szuka gospodyni. — Odczyt ze skanu · XII 2026
+
+110. [Tägliche Rundschau, 18 I 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FXGS56IQMO3J6X2EZRWLC3XDENLSE6HF?issuepage=8) · DE  
+   S. 8, zaręczyny Lisbeth Hellhoff z Fritzem Aßmy, „Engsee b. Schwessin”. — Odczyt ze skanu · XII 2026
+
+111. [Deutsche Tageszeitung, 18 VI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VDQKAIWYJETP4XWU4LNHRR5VGZWO62P3?issuepage=4) · DE  
+   S. 4, ogłoszenie Lisbeth Assmy, która szuka dziewczyny do pomocy w domu. — Odczyt ze skanu · XII 2026
+
+112. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 20 VIII 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WZT3I5EQLSFO75DJNCKB7A2AAAO2F6VF?issuepage=9) · DE  
+   S. 9, pozew Johanna Berndta oraz Franza i Johanna Lietzów ze Starzna przeciw Gertrude Witt, „früher zu Little Falls, Nordamerika”. — Odczyt ze skanu · XII 2026
+
+113. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 20 VIII 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WZT3I5EQLSFO75DJNCKB7A2AAAO2F6VF?issuepage=10) · DE  
+   S. 10, dalszy ciąg pozwu: hipoteka 238,52 marki dla rodzeństwa Berndtów. Sąd w Białym Borze, termin 17 października. — Odczyt ze skanu · XII 2026
+
+114. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 V 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590) · PL  
+   Nr 19 (132), wybory Miss Wsi Pomorza w Łodzierzy. — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 V 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67591) · PL  
+   Nr 20 (133), rozmowa po konkursie i lista nagród. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
