@@ -196,6 +196,10 @@ Wiadomość o drugim pożarze przypomina pierwszy. Gazeta z Torunia, 3 maja. [
 
 4 października 1898 roku katoliccy nauczyciele z Prus Zachodnich zjechali się w Malborku. Na sali było około czterystu osób. Pierwszy referat wygłosił Lougear, nauczyciel ze Starzna. Mówił o temperamentach dzieci i o tym, jak z nimi postępować. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296) Na początku 1914 roku inny nauczyciel ze Starzna, Willwohl, należał do towarzystwa, które badało Kaszuby. [45](https://archive.org/details/pbc.gda.pl.Vereins_fur_Kaschubische_Volkskunde_5)
 
+### Cztery domy
+
+W czerwcu 1917 roku, w czasie pierwszej wojny światowej, w Starznie wybuchł duży pożar. Spłonęły cztery domy razem ze stajniami i stodołami. Nie uratowano prawie nic. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_150_170137/page/n5) Od czego się zapaliło i czyje to były domy, gazeta nie napisała.
+
 ### Pola pod las
 
 Między 1905 a 1910 rokiem gmina zmalała z 1740 hektarów do 959. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Słabe grunty kupiło państwo i posadziło na nich las. Mieszkańców zostało 213. [1](https://pl.wikipedia.org/wiki/Starzno) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
@@ -365,6 +369,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **27 IV 1893** — Drugi pożar. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72243185/page/n1/mode/1up)
 
 **4 X 1898** — W Malborku nauczyciel Lougear mówi o temperamentach dzieci. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296)
+
+**VI 1917** — Pożar czterech domów. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_150_170137/page/n5)
 
 **III 1925** — Dwaj bracia toną pod lodem. [46](https://www.digitale-sammlungen.de/de/view/bsb00085863?page=205)
 
@@ -807,6 +813,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Strafgesetzbuch für das Deutsche Reich, nowe brzmienie, 1876](https://www.digitale-sammlungen.de/de/view/bsb11439276?page=188) · DE  
    § 360 nr 3: kara dla rezerwistów, którzy wyjeżdżają z kraju bez pozwolenia. — Tekst rozpoznany maszynowo · XII 2026
+
+83. [„Die Presse”, Toruń, nr 150, 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_150_170137/page/n5) · DE  
+   Wiadomość z 27 czerwca: pożar czterech domów w Starznie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
