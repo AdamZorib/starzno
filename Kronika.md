@@ -80,7 +80,7 @@ Sześciu gospodarzy i siódme miejsce puste. Druk z 1935 roku. [18](https://p
 
 ### Narzeczona
 
-4 stycznia 1714 roku Jerzy Gehrke przyniósł do zamku w [Człuchowie](https://adamzorib.github.io/czluchow/) umowę. Kupował od rodziców dobra Brda i miał się żenić z Anną Marią Mixen, córką wolnego gospodarza ze Starzna. Rodzice pilnowali, żeby majątek nie wyszedł z rodu. Dla przyszłej synowej zrobili wyjątek. Nawet gdyby została sama i bez dzieci, miała zatrzymać Brdę do śmierci. [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+4 stycznia 1714 roku Jerzy Gehrke przyniósł do zamku w Człuchowie umowę. Kupował od rodziców dobra Brda i miał się żenić z Anną Marią Mixen, córką wolnego gospodarza ze Starzna. Rodzice pilnowali, żeby majątek nie wyszedł z rodu. Dla przyszłej synowej zrobili wyjątek. Nawet gdyby została sama i bez dzieci, miała zatrzymać Brdę do śmierci. [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Papier, którego nie pokazał
 
@@ -152,6 +152,14 @@ Nitz powiedział, że chce poszukać pracy przy szosie w okolicy Koszalina. Urz
 
 Ogłoszenie z Koszalina, 30 marca 1855 roku. W czwartym i piątym wierszu: „Andreas Nitz aus Starsen”. [25](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=414)
 
+### Ostrówek na sprzedaż
+
+W marcu 1863 roku W. Bedau ogłosił w magdeburskiej gazecie, że sprzedaje majątek Ostrówek. Miał 1890 mórg i całe wyposażenie. Kupcy mieli przyjść 16 kwietnia o trzeciej po południu do adwokata w Szczecinie. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BCMPUEZGV2DXKWX4G5A44ISUUKDZDBGM?issuepage=13) Czy ktoś wtedy kupił, nie wiemy. Prawie dwadzieścia lat później nazwisko Bedau znów stoi na liście właścicieli. [14](https://www.digitale-sammlungen.de/de/view/bsb11575756?page=141)
+
+![Majątek na sprzedaż](assets/u_engsee1863.webp)
+
+W. Bedau ogłasza sprzedaż Ostrówka, po niemiecku Engsee. Gazeta z Magdeburga, 13 marca 1863. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BCMPUEZGV2DXKWX4G5A44ISUUKDZDBGM?issuepage=13)
+
 ### Dwa Starzna
 
 Wieś była podzielona. W 1864 roku Starzno Królewskie miało 26 domów i 177 mieszkańców, Starzno Szlacheckie pięć domów i 36 mieszkańców. [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) Około 1870 roku połączono je w jedną gminę. [1](https://pl.wikipedia.org/wiki/Starzno) Pocztę przywożono zza granicy prowincji, z Rummelsburga, dzisiejszego Miastka. [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up)
@@ -190,6 +198,8 @@ Lista z czerwca 1885 roku. Numery 11 i 12 to August Wollschläger i Hermann 
 
 Między 1882 a 1885 rokiem Ostrówek zmieniał właściciela raz po raz. Badacz wyliczył siedem nazwisk: Bedau, Haacke, Metz, Röseler, Miche, Sorsky i Bertha von Bosse. [14](https://www.digitale-sammlungen.de/de/view/bsb11575756?page=141) Ostatnia, baronowa von Bosse, nie utrzymała majątku. W styczniu 1888 roku poszedł na licytację, a w 1894 roku jeszcze raz. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689735) [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_066_246753)
 
+Pod koniec marca 1885 roku o Ostrówku mówiono w sądzie w Berlinie. Kupca oskarżono, że płacił za majątki hipotekami bez wartości. Hipoteka to dług zapisany na ziemi. Jednego z właścicieli poznał w listopadzie 1882 roku. Za jego dwór dał później między innymi wpis na 36 tysięcy marek na Ostrówku. Potem zamienił go na trzy inne, według oskarżenia także nic niewarte. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NQ3MZ7LVDRZRECYKJA4CQ34LFFNVKLHU?issuepage=3) [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AV5X5HIXRXZGSSRHC6HJOWYZKLY7OTGD?issuepage=5) Gazety nie napisały, gdzie leżał „Engsee”. Innego majątku o tej nazwie nie znamy. Wyroku nie znaleźliśmy.
+
 Inni wyjeżdżali za pracą. Około 1890 roku policzono, że ze Starzna jeździ na sezon, głównie do Saksonii, dziewięć osób na 247 mieszkańców. [81](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 ### Lokal na końcu okręgu
@@ -226,6 +236,10 @@ Na początku stycznia 1896 roku gazeta podała, że w [Koczale](https://adamzor
 
 4 października 1898 roku katoliccy nauczyciele z Prus Zachodnich zjechali się w Malborku. Na sali było około czterystu osób. Pierwszy referat wygłosił Lougear, nauczyciel ze Starzna. Mówił o temperamentach dzieci i o tym, jak z nimi postępować. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296) Na początku 1914 roku inny nauczyciel ze Starzna, Willwohl, należał do towarzystwa, które badało Kaszuby. [45](https://archive.org/details/pbc.gda.pl.Vereins_fur_Kaschubische_Volkskunde_5)
 
+### Czworo pod murami
+
+W nocy na niedzielę 18 czerwca 1905 roku nad Starznem była burza. Spłonął stary dom robotników. Mury się zawaliły i przysypały cztery osoby. Kilka z nich było śmiertelnie rannych. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JG4KB7VE54ENNNW2XN53L753SVNV7POL?issuepage=16) [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KFZL2PJIJ7NI37G37K5JU7W3FEOSJAKH?issuepage=9) „Szczegółów jeszcze brak”, kończyła gazeta. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JG4KB7VE54ENNNW2XN53L753SVNV7POL?issuepage=16) Dalszego ciągu nie znaleźliśmy. Nie wiemy, kim byli ci ludzie ani ilu przeżyło.
+
 ### Listy strat
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 27 wpisów z miejscem Starsen w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Storsen. To 23 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 4 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [84](https://doi.org/10.5281/zenodo.18330751)
@@ -243,6 +257,12 @@ W czerwcu 1917 roku, w czasie pierwszej wojny światowej, w Starznie wybuch�
 Między 1905 a 1910 rokiem gmina zmalała z 1740 hektarów do 959. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Słabe grunty kupiło państwo i posadziło na nich las. Mieszkańców zostało 213. [1](https://pl.wikipedia.org/wiki/Starzno) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 ## 1918–1945 · Lód, ptak i puste miejsce w książkach
+
+### Dziesięć gęsi
+
+Po pierwszej wojnie światowej niedaleko Starzna biegła granica z Polską. Jesienią 1920 roku ogłoszono, ile drobiu mogą przynieść zza niej ludzie z pasa przy granicy. Pas zaczynał się od drogi ze Starzna przez [Koczałę](https://adamzorib.github.io/koczala/), [Przechlewo](https://adamzorib.github.io/przechlewo/) i [Człuchów](https://adamzorib.github.io/czluchow/) do [Debrzna](https://adamzorib.github.io/debrzno/). [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
+
+Na własne potrzeby wolno było przynieść dziesięć gęsi, dziesięć indyków albo dwadzieścia sztuk innego drobiu. Na żądanie trzeba było pokazać zaświadczenie, najwyżej sprzed ośmiu dni, że ktoś tu mieszka i nie handluje drobiem. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
 
 ### Kruchy lód
 
@@ -262,6 +282,14 @@ W 1927 roku jedyny nauczyciel uczył 38 dzieci. Wśród nich było pięcioro e
 
 Starsen nad jeziorem, Engsee przy szosie, a na wyspie w dużym jeziorze podpis „Burgwall”. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
 
+### Osiemdziesiąt procent
+
+W lipcu 1927 roku gazety napisały o gwałtownej burzy w Starznie. Zniszczyła osiemdziesiąt procent zbóż. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F3D266Y5XVQQRYKPC3DVAFVKCYQOCUK6?issuepage=8) [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKD6G2RZ6TOLRDVSUX2TC5XLNIQEKRCE?issuepage=3) Dnia burzy nie podały. Wiadomość ukazała się 27 lipca.
+
+### Służący, 26 lat
+
+W sierpniu 1932 roku Paul Berndt ze Starzna szukał pracy przez gazetę w Münster, na drugim końcu Niemiec. Napisał o sobie: służący, 26 lat, kawaler, metr siedemdziesiąt, czarne włosy, katolik. Chciał piętnaście marek miesięcznie. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7UKLYEXG2JTSJGWRIFAJCNFO7EA6GCQC?issuepage=4) Jako powiat podał Rummelsburg, dziś Miastko. Starzno należało do powiatu człuchowskiego, ale leżało przy samej granicy. To więc najpewniej ta wieś. Czy ktoś go zatrudnił, nie wiemy.
+
 ### Obrączka F 7820
 
 12 października 1933 roku P. Krause, zapewne nauczyciel, znalazł w Starznie szpaka z obrączką. Miała numer F 7820. Trzy miesiące wcześniej młodego ptaka złapano w sieć na litewskim wybrzeżu, na przylądku Ventė, 330 kilometrów stąd. Wiadomość przekazało poselstwo Litwy w Niemczech. [48](https://archive.org/details/mgf-darbai-t.-10.2-1936-1936)
@@ -269,6 +297,10 @@ Starsen nad jeziorem, Engsee przy szosie, a na wyspie w dużym jeziorze podpis
 ### Wieś z jednej strony
 
 W 1937 roku geograf podał Starzno jako przykład wsi, której wyrosła tylko połowa. Zagrody stoją zwartym rzędem po jednej stronie drogi. Po drugiej jest jezioro. [49](https://archive.org/details/dalv-11)
+
+### Prąd i maszyny
+
+W grudniu 1938 roku spółdzielnia elektryczna w Starznie przyjęła nowy statut. Miała dostarczać prąd, dbać o sieć i utrzymywać wspólne maszyny rolnicze. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZZ5VDYQKYP53ELSXIKSR2F7MJFCLTKNV?issuepage=29) Od kiedy we wsi świeciły żarówki, nie wiemy.
 
 ### Rok 1945
 
@@ -398,6 +430,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **30 III 1855** — Urząd szuka Andreasa Nitza. [25](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=414)
 
+**III 1863** — W. Bedau ogłasza sprzedaż Ostrówka. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BCMPUEZGV2DXKWX4G5A44ISUUKDZDBGM?issuepage=13)
+
 **ok. 1870** — Dwa Starzna stają się jedną gminą. [1](https://pl.wikipedia.org/wiki/Starzno)
 
 **1 XII 1871** — 287 mieszkańców. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
@@ -422,17 +456,27 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **4 X 1898** — W Malborku nauczyciel Lougear mówi o temperamentach dzieci. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296)
 
+**18 VI 1905** — W burzy pali się i wali dom robotników. Cztery osoby pod gruzami. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JG4KB7VE54ENNNW2XN53L753SVNV7POL?issuepage=16)
+
 **1914–1919** — Listy strat z wojny. Przy 4 nazwiskach słowo „nie żyje”. [84](https://doi.org/10.5281/zenodo.18330751)
 
 **VI 1917** — Pożar czterech domów. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_150_170137/page/n5)
+
+**XI 1920** — Ogłoszono, ile drobiu wolno przynieść zza granicy. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
 
 **III 1925** — Dwaj bracia toną pod lodem. [46](https://www.digitale-sammlungen.de/de/view/bsb00085863?page=205)
 
 **1 V 1927** — Jeden nauczyciel, 38 dzieci. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
+**VII 1927** — Burza niszczy osiemdziesiąt procent zbóż. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F3D266Y5XVQQRYKPC3DVAFVKCYQOCUK6?issuepage=8)
+
 **30 IX 1928** — Ostrówek włączony do gminy. [2](https://de.wikipedia.org/wiki/Starzno)
 
+**VIII 1932** — Paul Berndt, najpewniej stąd, szuka posady służącego w Westfalii. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7UKLYEXG2JTSJGWRIFAJCNFO7EA6GCQC?issuepage=4)
+
 **12 X 1933** — Szpak z litewską obrączką. [48](https://archive.org/details/mgf-darbai-t.-10.2-1936-1936)
+
+**18 XII 1938** — Nowy statut spółdzielni elektrycznej. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZZ5VDYQKYP53ELSXIKSR2F7MJFCLTKNV?issuepage=29)
 
 **II 1945** — Walki o wieś. [51](https://archive.org/details/pommern1945eines0000lind)
 
@@ -901,6 +945,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 92. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 16 XII 1959, nr 10, poz. 52 i 53](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) · PL  
    Gromada Pietrzykowo zniesiona z dniem 31 XII 1959. Starzno przechodzi do gromady Lubkowo. — Sprawdzono ze źródłem · XII 2026
+
+93. [„Magdeburgische Zeitung”, 13 III 1863](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BCMPUEZGV2DXKWX4G5A44ISUUKDZDBGM?issuepage=13) · DE  
+   S. 13. W. Bedau sprzedaje majątek Engsee, czyli Ostrówek, 1890 mórg — Odczyt ze skanu · XII 2026
+
+94. [„Tägliche Rundschau”, 1 IV 1885](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NQ3MZ7LVDRZRECYKJA4CQ34LFFNVKLHU?issuepage=3) · DE  
+   S. 3. Sprawozdanie z procesu w Berlinie o hipoteki bez wartości, w tym 36 000 marek na Engsee — Odczyt ze skanu · XII 2026
+
+95. [„Hamburgischer Correspondent”, 2 IV 1885](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AV5X5HIXRXZGSSRHC6HJOWYZKLY7OTGD?issuepage=5) · DE  
+   S. 5. Drugie sprawozdanie z tego samego procesu — Tekst rozpoznany maszynowo · XII 2026
+
+96. [„Der Reichsbote”, 20 VI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JG4KB7VE54ENNNW2XN53L753SVNV7POL?issuepage=16) · DE  
+   S. 16. Burza w nocy na 18 czerwca 1905, zawalony dom robotników w Starznie — Odczyt ze skanu · XII 2026
+
+97. [„Der sächsische Erzähler”, 22 VI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KFZL2PJIJ7NI37G37K5JU7W3FEOSJAKH?issuepage=9) · DE  
+   S. 9. Druga wiadomość o tym samym zdarzeniu — Tekst rozpoznany maszynowo · XII 2026
+
+98. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 18 XI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2) · DE  
+   S. 2. Przepis o przenoszeniu drobiu z Polski przez mieszkańców pasa przy granicy — Odczyt ze skanu · XII 2026
+
+99. [„Harburger Tageblatt”, 27 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F3D266Y5XVQQRYKPC3DVAFVKCYQOCUK6?issuepage=8) · DE  
+   S. 8. Burza zniszczyła w Starznie 80 procent zbóż — Odczyt ze skanu · XII 2026
+
+100. [„Bünder Tageblatt”, 27 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKD6G2RZ6TOLRDVSUX2TC5XLNIQEKRCE?issuepage=3) · DE  
+   S. 3. Ta sama wiadomość w drugiej gazecie — Tekst rozpoznany maszynowo · XII 2026
+
+101. [„Münsterischer Anzeiger”, 24 VIII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7UKLYEXG2JTSJGWRIFAJCNFO7EA6GCQC?issuepage=4) · DE  
+   S. 4. Ogłoszenie Paula Berndta ze Starzna, służącego, który szuka posady — Tekst rozpoznany maszynowo · XII 2026
+
+102. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 21 II 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZZ5VDYQKYP53ELSXIKSR2F7MJFCLTKNV?issuepage=29) · DE  
+   S. 29. Rejestr: spółdzielnia elektryczna w Starznie, nowy statut z 18 grudnia 1938, wpis z 30 stycznia 1939 — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
