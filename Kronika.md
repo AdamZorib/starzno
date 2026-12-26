@@ -354,6 +354,12 @@ Telefony założono we wsi dopiero na przełomie 1999 i 2000 roku. Mieszkańcy
 
 W lipcu 2001 roku w Koczale był turniej sołectw. Rzucano między innymi wałkiem w tekturowego mężczyznę, aż się połamał. Wygrały dzieci z Krakowa, które były w Starznie na koloniach. Prawdziwi mieszkańcy Starzna zajęli dalsze miejsce. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
 
+### Szybowiec na drzewie
+
+W lipcu 2001 roku w ośrodku szkoleniowym w Starznie było ponad dwustu kandydatów na strażaków. Przyjechali z całego województwa. Na jednym turnusie mieszkało ich około stu dwudziestu. Sama wieś miała wtedy około stu mieszkańców. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603)
+
+Uczestnicy mogli pokazać, co umieją. „Wchodzili na drzewo, aby ściągnąć szybowiec, który na nim zawisł”, opowiadał oficer straży. Skąd się tam wziął, gazeta nie napisała. Jeden z uczestników w dniu swoich urodzin wylądował w wodzie. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603)
+
 ### Szukając prawdziwego faceta
 
 W 2001 roku ogólnopolskie pismo napisało, że w Starznie rządzą kobiety. Coś w tym było. Kobieta była sołtysem, strażaczki gasiły pożary, a we wsi mieszkała chyba jedyna ministrantka w powiecie. Gazeta z Człuchowa wysłała więc dwoje reporterów, żeby znaleźli tu jakichś chłopów. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608)
@@ -368,7 +374,15 @@ W maju tego samego roku gazeta napisała o konkursie Miss Wsi Pomorza w Łodz
 
 Pod koniec 2000 roku spółka Poldanor chciała zbudować koło wsi fermę na piętnaście tysięcy prosiąt. Protestowali sąsiedzi z gminy Miastko i część mieszkańców okolicy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59941) Firma zrezygnowała. „Nie chcieliśmy się kłócić z samorządem miasteckim”, tłumaczył jej przedstawiciel w marcu 2001 roku. Wtedy chciała już budować koło Łękini. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
 
-Kuźnia we wsi robiła już wtedy płoty i balustrady zamiast podków. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Wiosną 2003 roku Starzno miało najmłodszego sołtysa w powiecie. Miał 24 lata. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) We wrześniu radni gminy wsiedli na rowery i objechali wsie, także Starzno. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+Kuźnia we wsi robiła już wtedy płoty i balustrady zamiast podków. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Wiosną 2003 roku Starzno miało najmłodszego sołtysa w powiecie. Miał 24 lata. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551)
+
+### Radni na pożyczonych rowerach
+
+5 września 2003 roku rada gminy Koczała nie obradowała w sali. Radni mieli przyjechać z rowerami. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74580) Ruszyli spod szkoły w Koczale „Szafirowym szlakiem”. Była to nowa ścieżka rowerowa przez Dymin i Starzno. Zaplanowali 25 kilometrów. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74580) „Ja sam nigdy jeszcze nie jechałem tak daleko rowerem”, przyznał przewodniczący rady Tadeusz Lisowski. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+
+Większość radnych miała rowery pożyczone. Wójt Bernard Mrozewski też. Martwił się głównie o to, żeby jego rower nie miał przerzutek. Na postoju głosowano nad zmianą w budżecie, bo nie mogła czekać. W połowie drogi, przy wigwamach, była dłuższa przerwa. Stamtąd część osób wróciła do domu samochodami. Reszta dojechała do końca, między innymi przez Starzno. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+
+Ta sama rada obradowała już na kajakach i przy drodze do Załęża, gdzie radni sadzili drzewa. Przewodniczący rady w Debrznie był przeciwny takim pomysłom. „Sesja to zbyt poważna sprawa”, powiedział. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
 
 ### Hostia w wozie strażackim
 
@@ -534,7 +548,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 2001** — Firma nie chce już fermy koło Starzna, wybiera okolice Łękini. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
 
+**VII 2001** — Ponad dwustu kandydatów na strażaków w ośrodku w Starznie. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603)
+
 **IX 2001** — Reporterzy szukają we wsi mężczyzn. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608)
+
+**5 IX 2003** — Rada gminy obraduje na rowerach i jedzie przez Starzno. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74580) [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
 
 **2006** — Gazeta opisuje byka Reksa. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
@@ -1056,6 +1074,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 115. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 V 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67591) · PL  
    Nr 20 (133), rozmowa po konkursie i lista nagród. — Tekst rozpoznany maszynowo · XII 2026
+
+116. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 VIII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) · PL  
+   S. 5: „Nauka i zabawa”, obóz kandydatów na strażaków w Starznie. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 VIII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74580) · PL  
+   S. 5: „Przy stole i na kole”, zapowiedź sesji rady gminy na rowerach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
