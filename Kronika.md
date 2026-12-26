@@ -968,13 +968,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 8. Burza zniszczyła w Starznie 80 procent zbóż — Odczyt ze skanu · XII 2026
 
 100. [„Bünder Tageblatt”, 27 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QKD6G2RZ6TOLRDVSUX2TC5XLNIQEKRCE?issuepage=3) · DE  
-   S. 3. Ta sama wiadomość w drugiej gazecie — Tekst rozpoznany maszynowo · XII 2026
+   S. 3. Ta sama wiadomość w drugiej gazecie — Odczyt ze skanu · XII 2026
 
 101. [„Münsterischer Anzeiger”, 24 VIII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7UKLYEXG2JTSJGWRIFAJCNFO7EA6GCQC?issuepage=4) · DE  
-   S. 4. Ogłoszenie Paula Berndta ze Starzna, służącego, który szuka posady — Tekst rozpoznany maszynowo · XII 2026
+   S. 4. Ogłoszenie Paula Berndta ze Starzna, służącego, który szuka posady — Odczyt ze skanu · XII 2026
 
 102. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 21 II 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZZ5VDYQKYP53ELSXIKSR2F7MJFCLTKNV?issuepage=29) · DE  
-   S. 29. Rejestr: spółdzielnia elektryczna w Starznie, nowy statut z 18 grudnia 1938, wpis z 30 stycznia 1939 — Tekst rozpoznany maszynowo · XII 2026
+   S. 29. Rejestr: spółdzielnia elektryczna w Starznie, nowy statut z 18 grudnia 1938, wpis z 30 stycznia 1939 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
