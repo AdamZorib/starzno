@@ -18,7 +18,7 @@ Opis granicy ziemi człuchowskiej w książce z 1858 roku. Jest jezioro, wsi 
 
 Na mapie z 1935 roku na wyspie w Jeziorze Głębokim stoi podpis „Burgwall”, czyli grodzisko. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) To zapewne ten sam punkt graniczny, co pięćset lat wcześniej. W 1896 roku zbadało ją muzeum z Gdańska. Znalazło dużo węgla dębowego, kilka zdobionych skorup, kawałek żelaza i resztki dębowych pali, które biegły do brzegu. [66](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) Kto mieszkał na wyspie, nie wiemy.
 
-Badacz dziejów wsi Jacek Bublewicz przypuszczał, że Starzno istniało już przed 1310 rokiem i zniszczyły je wojny XV wieku. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Dokumentu nie znaleźliśmy. Podobnie pisano w 1949 roku: po wojnach późnego średniowiecza Starzno miało zarosnąć lasem, tak jak [Łękinia](https://adamzorib.github.io/lekinia/) i [Pieniężnica](https://adamzorib.github.io/pienieznica/). [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS016476_1949_001_002/page/n77/mode/1up) Pewne jest, że w 1564 roku miejsce miało już nazwę, ale stało puste. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Badacz dziejów wsi Jacek Bublewicz przypuszczał, że Starzno istniało już przed 1310 rokiem i zniszczyły je wojny XV wieku. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Dokumentu nie znaleźliśmy. Podobnie pisano w 1949 roku: po wojnach późnego średniowiecza Starzno miało zarosnąć lasem, tak jak Łękinia i [Pieniężnica](https://adamzorib.github.io/pienieznica/). [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS016476_1949_001_002/page/n77/mode/1up) Pewne jest, że w 1564 roku miejsce miało już nazwę, ale stało puste. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ## 1454–1772 · Dwa psy, wysepka i pusta karczma
 
@@ -126,6 +126,22 @@ Przez dwadzieścia sześć lat był proboszczem w Wejherowie i opiekował się
 
 Życiorys księdza Rooka w książce o kalwarii w Wejherowie. [23](https://polona.pl/preview/fd10fe43-7307-4516-9350-a644cf42462e)
 
+### Nauczyciel Schmelter
+
+7 sierpnia 1841 roku Michael Schmelter dostał na stałe posadę nauczyciela w Starznie. Był katolikiem. [85](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=850) Kiedy przestał tu uczyć Michał Rook, nie wiemy.
+
+### Rok blokady
+
+Owce w Starznie zachorowały na świerzb. 30 stycznia 1843 roku urząd ogłosił blokadę. Objęła też Pietrzykówko, Trzyniec i osadę Schulzenwalde koło Starzna. Zniesiono ją dopiero po roku, 3 lutego 1844 roku, gdy choroba minęła. [86](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=138) Najpewniej nie wolno było w tym czasie wyprowadzać owiec ze wsi.
+
+![„Räudekrankheit unter den Schafen”](assets/u_owce1843.webp)
+
+Po polsku: świerzb u owiec. Urząd znosi blokadę Starzna i trzech innych miejscowości. [86](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=138)
+
+### Grosze dla pogorzelców
+
+W 1854 roku zbierano pieniądze dla ludzi, którzy stracili domy w pożarze Sępólna Krajeńskiego. Starzno dało 12 srebrnych groszy i 6 fenigów. [Koczała](https://adamzorib.github.io/koczala/) dała talara, 12 groszy i 6 fenigów. Listę wydrukowała w sierpniu urzędowa gazeta. [87](https://www.digitale-sammlungen.de/de/view/bsb10014926?page=293)
+
 ### Nitz idzie szukać pracy
 
 Andreas Nitz ze Starzna dostał wyrok za dwie kradzieże i opór wobec urzędnika. Odsiedział sześć tygodni. Potem jeszcze przez rok miała go pilnować policja. [25](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=414)
@@ -191,6 +207,14 @@ W kwietniu 1893 roku spłonęło kolejnych osiem budynków. Gazeta przypomnia�
 ![„Ojciec siedmiorga dzieci”](assets/pozar1893.webp)
 
 Wiadomość o drugim pożarze przypomina pierwszy. Gazeta z Torunia, 3 maja. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72243185/page/n1/mode/1up)
+
+### Wypadek na Ostrówku
+
+28 września 1893 roku przed południem robotnik Spitschack pracował w stodole na Ostrówku, wysoko nad klepiskiem. Słoma usunęła się pod nim i spadł. Zginął na miejscu. Miał 28 lat. Zostawił żonę i dwoje małych dzieci. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_232_246304/page/n4)
+
+### Związek nauczycieli
+
+Na początku stycznia 1896 roku gazeta podała, że w [Koczale](https://adamzorib.github.io/koczala/) powstał związek katolickich nauczycieli. Przewodniczącym został Lougear ze Starzna. W zarządzie byli też Wienke z [Łękini](https://adamzorib.github.io/lekinia/) i Schütt z Koczały. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4)
 
 ### O temperamentach
 
@@ -358,6 +382,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **6 II 1830** — Rodzi się przyszły ksiądz Jan Albert Rook. [23](https://polona.pl/preview/fd10fe43-7307-4516-9350-a644cf42462e)
 
+**7 VIII 1841** — Michael Schmelter zostaje nauczycielem na stałe. [85](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=850)
+
+**30 I 1843** — Blokada z powodu świerzbu u owiec. Potrwa rok. [86](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=138)
+
+**VIII 1854** — Urzędowa gazeta drukuje datek Starzna dla pogorzelców z Sępólna Krajeńskiego. [87](https://www.digitale-sammlungen.de/de/view/bsb10014926?page=293)
+
 **30 III 1855** — Urząd szuka Andreasa Nitza. [25](https://www.digitale-sammlungen.de/de/view/bsb10795764?page=414)
 
 **ok. 1870** — Dwa Starzna stają się jedną gminą. [1](https://pl.wikipedia.org/wiki/Starzno)
@@ -375,6 +405,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 VIII 1892** — Pożar wsi. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n2/mode/1up)
 
 **27 IV 1893** — Drugi pożar. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72243185/page/n1/mode/1up)
+
+**28 IX 1893** — Na Ostrówku robotnik Spitschack spada w stodole i ginie. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_232_246304/page/n4)
+
+**I 1896** — Gazeta podaje, że Lougear prowadzi nowy związek nauczycieli. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4)
 
 **4 X 1898** — W Malborku nauczyciel Lougear mówi o temperamentach dzieci. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_235_259296)
 
@@ -829,6 +863,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 84. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 27 wpisów z miejscem Starsen, Kreis Schlochau, 23 różne nazwiska z imieniem, 4 ze słowem „tot”. Także z przekręconą nazwą, na przykład Storsen. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+85. [Dziennik urzędowy rejencji w Kwidzynie, 1841](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=850) · DE  
+   S. 382, nr 39: Michael Schmelter, Starsen, 7 sierpnia 1841, na stałe, katolik — Odczyt ze skanu · XII 2026
+
+86. [Dziennik urzędowy rejencji w Kwidzynie, 1844](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=138) · DE  
+   Ogłoszenie z 3 lutego 1844: koniec świerzbu u owiec i koniec blokady z 30 stycznia poprzedniego roku — Odczyt ze skanu · XII 2026
+
+87. [Dziennik urzędowy rejencji w Kwidzynie, nr 32, 9 VIII 1854](https://www.digitale-sammlungen.de/de/view/bsb10014926?page=293) · DE  
+   S. 245–247, nr 56: datek ze Starzna dla pogorzelców z Sępólna Krajeńskiego (Zempelburg) — Odczyt ze skanu · XII 2026
+
+88. [„Der Gesellige”, Grudziądz, nr 232, 3 X 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_232_246304/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 29 września: wypadek w stodole w Engsee — Odczyt ze skanu · XII 2026
+
+89. [„Der Gesellige”, Grudziądz, nr 4, 5 I 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 3 stycznia: związek katolickich nauczycieli w Koczale — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
