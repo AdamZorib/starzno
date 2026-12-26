@@ -208,6 +208,8 @@ Inni wyjeżdżali za pracą. Około 1890 roku policzono, że ze Starzna jeździ
 
 Komisję parlamentu też zdziwiło, że lokal był na samym skraju okręgu. Zauważyła jednak, że okręg wyglądał tak już w 1881 roku. Zaproponowała uznać wybór za ważny. O okręgach chciała tylko zawiadomić rząd pruski. [90](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=900) Co było dalej, nie wiemy.
 
+Dwa tygodnie przed wyborami, 17 listopada 1890 roku, majątek Dźwierzno miał iść na licytację. Liczył 713 hektarów. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_215_232257/page/n1) Czy go sprzedano i komu, nie wiemy.
+
 ### Hinz wraca do ognia
 
 15 sierpnia 1892 roku wieś się paliła. Gospodarz Hinz szukał w płonącym domu żony i dziecka. Oni byli już bezpieczni na zewnątrz. Spadł na niego strop. Gazeta pisała, że nie wiadomo, czy przeżyje. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n2/mode/1up)
@@ -975,6 +977,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 102. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 21 II 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZZ5VDYQKYP53ELSXIKSR2F7MJFCLTKNV?issuepage=29) · DE  
    S. 29. Rejestr: spółdzielnia elektryczna w Starznie, nowy statut z 18 grudnia 1938, wpis z 30 stycznia 1939 — Odczyt ze skanu · XII 2026
+
+103. [„Der Gesellige”, Grudziądz, nr 215, IX 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_215_232257/page/n1) · DE  
+   Zapowiedź licytacji majątku Dźwierzno (Darsen). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
