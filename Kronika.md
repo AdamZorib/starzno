@@ -118,7 +118,7 @@ W 1823 roku wydrukowano w Królewcu starą kronikę z czasów krzyżackich. 
 
 Lista tych, którzy zamówili kronikę z czasów krzyżackich. W drugim wierszu szkoła wiejska w Starznie. [75](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
 
-Na liście są też szkoły w innych wsiach z okolicy, na przykład w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/), [Słupi](https://adamzorib.github.io/slupia/) i [Strzeczonie](https://adamzorib.github.io/strzeczona/). [75](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Pewnie ktoś zamówił książki dla wszystkich naraz. Czy dzieci kiedykolwiek ją czytały, nie wiemy.
+Na liście są też szkoły w innych wsiach z okolicy, na przykład w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/), Słupi i [Strzeczonie](https://adamzorib.github.io/strzeczona/). [75](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Pewnie ktoś zamówił książki dla wszystkich naraz. Czy dzieci kiedykolwiek ją czytały, nie wiemy.
 
 ### Syn nauczyciela
 
@@ -294,7 +294,7 @@ W grudniu tego samego roku gazeta wymieniła Ostrówek wśród majątków, któ
 
 ### Gęsi zza granicy
 
-Po pierwszej wojnie światowej niedaleko Starzna biegła granica z Polską. Jesienią 1920 roku ogłoszono, ile drobiu mogą przynieść zza niej ludzie z pasa przy granicy. Pas zaczynał się od drogi ze Starzna przez [Koczałę](https://adamzorib.github.io/koczala/), [Przechlewo](https://adamzorib.github.io/przechlewo/) i [Człuchów](https://adamzorib.github.io/czluchow/) do [Debrzna](https://adamzorib.github.io/debrzno/). [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
+Po pierwszej wojnie światowej niedaleko Starzna biegła granica z Polską. Jesienią 1920 roku ogłoszono, ile drobiu mogą przynieść zza niej ludzie z pasa przy granicy. Pas zaczynał się od drogi ze Starzna przez [Koczałę](https://adamzorib.github.io/koczala/), [Przechlewo](https://adamzorib.github.io/przechlewo/), [Człuchów](https://adamzorib.github.io/czluchow/) i [Słupię](https://adamzorib.github.io/slupia/) do [Debrzna](https://adamzorib.github.io/debrzno/). [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
 
 Na własne potrzeby wolno było przynieść dziesięć gęsi, dziesięć indyków albo dwadzieścia sztuk innego drobiu. Na żądanie trzeba było pokazać zaświadczenie, najwyżej sprzed ośmiu dni, że ktoś tu mieszka i nie handluje drobiem. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SWDZNPUDLCZIP6QVWX5VNP2IMQXI3SU?issuepage=2)
 
@@ -1082,4 +1082,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1564–1768 znamy z wydań drukowanych, nie z oryginałów. Dzieje Ostrówka podajemy głównie za pracą A. Semraua z 1889 roku, a część wiadomości o wsi za Wikipedią, która streszcza opracowania regionalistów. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1564–1768 znamy z wydań drukowanych, nie z oryginałów. Dzieje Ostrówka podajemy głównie za pracą A. Semraua z 1889 roku, a część wiadomości o wsi za Wikipedią, która streszcza opracowania regionalistów. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Starzna, w: Ziemia Czarne, https://adamzorib.github.io/starzno/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
